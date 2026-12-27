@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.9",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Merkmale und Tags gleich mit dabei",
+      "text": "Neue Artikel bekommen Klasse, Merkmale und Tags in einem Schritt: über den Assistenten, dein eigenes KI-Programm oder eine Excel-Datei mit den Spalten class, attributes und tags. Auch bestehende Artikel lassen sich so ergänzen; du siehst vorher den alten und den neuen Wert. Übernommen wird nur, was ihr als Klasse und Merkmal angelegt habt. Nach dem Update hat der Assistent außerdem mehr Platz für längere Fragen, wenn eine ältere Installation ihn noch klein hielt."
+    },
+    "en": {
+      "title": "Attributes and tags right from the start",
+      "text": "New articles get class, attributes and tags in one step: through the assistant, your own AI program or an Excel file with the columns class, attributes and tags. Existing articles can be completed the same way; you see the old and the new value first. Only classes and attributes your company defined are taken. After the update the assistant also has more room for longer questions where an older installation kept it small."
+    }
+  },
+  {
     "version": "2026.12.27.8",
     "date": "2026-12-27",
     "de": {
