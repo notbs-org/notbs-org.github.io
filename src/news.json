@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.2",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Wareneingang: auspacken und ins Regal ziehen",
+      "text": "Alles da? Ein Klick, und die Ware liegt in den Regalen, in die sie gehört. Kam nur ein Teil oder soll etwas woanders hin, ziehst du den Artikel in sein Regal. Am Handy tippst du ihn an. Der Lieferschein kommt als Foto dazu, wenn du magst."
+    },
+    "en": {
+      "title": "Goods receipt: unpack and drag onto the shelf",
+      "text": "Everything there? One click, and the goods lie on the shelves where they belong. If only a part arrived, or something goes elsewhere, drag the article onto its shelf. On a phone you tap it. Add the delivery note as a photo if you like."
+    }
+  },
+  {
     "version": "2026.12.27.1",
     "date": "2026-12-27",
     "de": {
