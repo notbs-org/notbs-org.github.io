@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.1",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Die Produktakte beginnt in der Montage",
+      "text": "Welcher Motor steckt in welcher Maschine? Seriennummern und Chargen trägst du beim Bauen ein oder später nach, aufgehalten wird niemand. Baugruppen baust du vor, legst sie ins Lager und baust sie ein; ihre Daten kommen mit in die Akte der Maschine. Artikel und Stückliste haben jetzt eine gemeinsame Version. Und deine Zeit buchst du auch auf Baugruppen."
+    },
+    "en": {
+      "title": "The product file starts during assembly",
+      "text": "Which motor is in which machine? Enter serial numbers and lots while you build, or add them later; nobody is held up. Build assemblies beforehand, put them into stock and build them in; their data joins the machine's file. An article and its bill of materials now share one version. And you can record your time on assemblies, too."
+    }
+  },
+  {
     "version": "2026.12.26.7",
     "date": "2026-12-26",
     "de": {
