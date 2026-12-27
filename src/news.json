@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.5",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Der Assistent bleibt am Ball",
+      "text": "Lehnt der Server des Sprachmodells eine einzelne Anfrage ab, antwortet der Assistent danach wieder ganz normal. Bisher half dann nur ein Neustart."
+    },
+    "en": {
+      "title": "The assistant keeps going",
+      "text": "If the language model's server refuses a single request, the assistant answers normally again afterwards. Until now only a restart helped."
+    }
+  },
+  {
     "version": "2026.12.27.4",
     "date": "2026-12-27",
     "de": {
