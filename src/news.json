@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.8",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Viele Artikel auf einmal",
+      "text": "Der Assistent und dein eigenes KI-Programm bereiten bis zu 100 neue Artikel als eine Liste vor; du prüfst und übernimmst sie einmal. Eine Stückliste lässt sich vorher mit euren Artikeln vergleichen, ohne etwas zu ändern. Rechnungen und Angebote als PDF werden deutlich zuverlässiger gelesen, und du findest Dokumente auch über Dateiname und Absender. Im Handbuch steht jetzt, welche Werkzeuge ein eigenes KI-Programm bekommt."
+    },
+    "en": {
+      "title": "Many articles at once",
+      "text": "The assistant and your own AI program prepare up to 100 new articles as one list; you check and apply it once. A parts list can be compared with your articles first, without changing anything. Invoices and quotations in PDF are read much more reliably, and you find documents by file name and sender, too. The handbook now says which tools an own AI program gets."
+    }
+  },
+  {
     "version": "2026.12.27.7",
     "date": "2026-12-27",
     "de": {
