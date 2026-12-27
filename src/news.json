@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.4",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Weniger Klicks",
+      "text": "Ein Dokument siehst du sofort, wenn du es öffnest. Am Artikel änderst du mit einem Knopf Bezeichnung, Preise und Lieferant. Es gibt nur noch einen Import, Menü und Administration sind kürzer, und das einzige Lager öffnet sich direkt. Kanban funktioniert jetzt auch für Ware ohne Version."
+    },
+    "en": {
+      "title": "Fewer clicks",
+      "text": "You see a document as soon as you open it. On an article, one button changes the name, prices and supplier. There is only one import, the menu and the administration are shorter, and the only warehouse opens directly. Kanban now also works for goods without a version."
+    }
+  },
+  {
     "version": "2026.12.27.3",
     "date": "2026-12-27",
     "de": {
