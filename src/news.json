@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.3",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Dem Assistenten eine Rechnung mailen",
+      "text": "Schick dem Assistenten eine PDF-Rechnung und schreib dazu, was er tun soll. Er liest die Artikel heraus und schlägt sie dir vor, du bestätigst. Dazu: Die Auftragsakte ist vom Auftrag aus einen Klick entfernt, die Kosten sind auf einen Blick lesbar, und alte Mails lassen sich löschen."
+    },
+    "en": {
+      "title": "Mail an invoice to the assistant",
+      "text": "Send the assistant a PDF invoice and write what it should do. It reads the articles and proposes them, you confirm. Also: the order file is one click away from the order, its costs read at a glance, and old mails can be deleted."
+    }
+  },
+  {
     "version": "2026.12.27.2",
     "date": "2026-12-27",
     "de": {
