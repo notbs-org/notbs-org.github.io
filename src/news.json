@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.27.7",
+    "date": "2026-12-27",
+    "de": {
+      "title": "Der Assistent macht weiter",
+      "text": "Sag dem Assistenten alles auf einmal, zum Beispiel: Angebot angenommen, Auftrag anlegen, fehlende Teile bestellen. Sobald du einen Schritt übernimmst, bereitet er den nächsten vor. Er merkt sich, was er nachgeschlagen hat, und sagt, welche Zahl nicht in euren Daten steht. Eigene KI-Programme bereiten jetzt einen Vorgang von der Anfrage bis zur Lieferung vor. Die offenen Posten zeigen, was heute fällig ist, und im Menü bleiben mehrere Bereiche offen."
+    },
+    "en": {
+      "title": "The assistant carries on",
+      "text": "Tell the assistant everything at once, for example: quotation accepted, create the order, buy the missing parts. As soon as you apply one step, it prepares the next. It remembers what it looked up and says which figure is not in your records. Own AI programs now prepare a job from the inquiry to the delivery. Open items show what is due today, and several areas of the menu stay open."
+    }
+  },
+  {
     "version": "2026.12.27.5",
     "date": "2026-12-27",
     "de": {
