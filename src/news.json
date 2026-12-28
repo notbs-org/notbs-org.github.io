@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.8",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Rest nicht mehr bauen",
+      "text": "Will der Kunde doch nur 5 statt 10 Stück, sagst du das jetzt am Montageauftrag. Was fertig ist, bleibt. Die Teile für die übrigen Stücke sind sofort wieder frei für andere Aufträge."
+    },
+    "en": {
+      "title": "Stop building the rest",
+      "text": "If the customer wants only 5 pieces instead of 10 after all, you now say so on the assembly order. What is finished stays. The parts for the other pieces are free again for other orders at once."
+    }
+  },
+  {
     "version": "2026.12.28.7",
     "date": "2026-12-28",
     "de": {
