@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.2",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Der Assistent bricht lange Antworten nicht mehr ab",
+      "text": "Wird eine Antwort zu lang, fasst sich der Assistent kürzer, statt abzubrechen. Kann er Tags oder Merkmale nicht übernehmen, nennt er sie mit dem Grund. Und in der Auftragsakte siehst du jetzt, wenn Teile erst im Bestellentwurf stehen und noch nicht bestellt sind."
+    },
+    "en": {
+      "title": "The assistant no longer breaks off long answers",
+      "text": "When an answer gets too long, the assistant keeps it shorter instead of breaking off. If it cannot take over tags or attributes, it names them with the reason. And a sales order now shows when parts are only on a draft purchase order and not ordered yet."
+    }
+  },
+  {
     "version": "2026.12.28.1",
     "date": "2026-12-28",
     "de": {
