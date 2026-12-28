@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.14",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Notizen mit Wiedervorlage und mehrere Ansprechpartner",
+      "text": "In der Kunden- und Lieferantenakte hältst du mit einem Klick fest, was besprochen wurde, und lässt dich an einem Tag deiner Wahl daran erinnern. Die Notiz steht dann auf deiner Startseite. Zu jedem Kunden und Lieferanten gibt es jetzt mehrere Ansprechpartner; Anruf und Mail starten mit einem Klick."
+    },
+    "en": {
+      "title": "Notes with a reminder and several contacts",
+      "text": "In the customer and supplier file you note with one click what was agreed, and choose a day to be reminded of it. The note is then on your start page. Every customer and supplier can now have several contacts; a call or a mail starts with one click."
+    }
+  },
+  {
     "version": "2026.12.28.13",
     "date": "2026-12-28",
     "de": {
