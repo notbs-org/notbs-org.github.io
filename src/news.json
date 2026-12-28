@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.7",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Der Assistent fragt nach, welchen Auftrag du meinst",
+      "text": "Fragst du „Was fehlt für diesen Auftrag noch?“, ohne einen zu nennen, fragt der Assistent jetzt zurück, statt über eine erfundene Nummer zu antworten. Offene Montage- und Kundenaufträge zeigen eine geänderte Menge von selbst. Die Demo-Firma hat jetzt Kabel in Metern und Fett in Kilogramm in ihren Stücklisten."
+    },
+    "en": {
+      "title": "The assistant asks which order you mean",
+      "text": "If you ask “What is still missing for this order?” without naming one, the assistant now asks back instead of answering about a made-up number. Open assembly and sales orders show a changed quantity by themselves. The demo company now has cable in metres and grease in kilograms in its bills of materials."
+    }
+  },
+  {
     "version": "2026.12.28.6",
     "date": "2026-12-28",
     "de": {
