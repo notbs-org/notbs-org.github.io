@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.3",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Der Assistent versteht Bestellungen und Aufträge besser",
+      "text": "Fragst du nach überfälligen Bestellungen, schaut der Assistent bei deinen Lieferanten nach und nicht bei den Kundenaufträgen. Fehlt bei einem Artikel der Lieferant, fragt er dich, wen er anschreiben soll. Und kann er gerade nicht antworten, sagt er dir den Grund."
+    },
+    "en": {
+      "title": "The assistant tells purchase orders and customer orders apart",
+      "text": "Ask for overdue purchase orders and the assistant looks at your suppliers, not at your customers' orders. If an article has no supplier, it asks you whom to write to. And when it cannot answer right now, it tells you why."
+    }
+  },
+  {
     "version": "2026.12.28.2",
     "date": "2026-12-28",
     "de": {
