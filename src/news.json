@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.11",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Auslastung: sehen, wo es in der Fertigung eng wird",
+      "text": "Die neue Seite „Auslastung“ zeigt je Maschinengruppe und Woche, wie viel verplant ist, und welche Aufträge nicht rechtzeitig fertig werden. Die Stunden kommen aus der Kalkulation; Arbeitspläne musst du nicht pflegen. In der Werkstatt genügt ein Klick auf „Fertig melden“. Offene Angebote siehst du schraffiert dazu. Jede Firma schaltet die Seite selbst ein. Außerdem behauptet der Assistent nichts mehr, was er nicht nachgesehen hat, und antwortet in der Sprache der Frage."
+    },
+    "en": {
+      "title": "Workload: see where production gets tight",
+      "text": "The new page “Workload” shows for each machine group and week how much is planned, and which orders will not be done in time. The hours come from the calculation; there are no routings to maintain. On the shop floor one click on “Report as done” is enough. Open quotations are added as a striped bar. Each company switches the page on for itself. The assistant also no longer claims what it has not looked up, and answers in the language of the question."
+    }
+  },
+  {
     "version": "2026.12.28.10",
     "date": "2026-12-28",
     "de": {
