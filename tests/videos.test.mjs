@@ -8,7 +8,8 @@ test("every video has both languages, a poster and a small file", async () => {
   const videos = JSON.parse(
     await readFile(new URL("../src/videos.json", import.meta.url), "utf8"),
   );
-  const expected = [];
+  // One recording from the virtual-factory repository, in German for both languages.
+  const expected = ["virtual-factory.mp4", "virtual-factory.webp"];
   for (const [id, languages] of Object.entries(videos))
     for (const lang of ["de", "en"]) {
       const { title, seconds, steps } = languages[lang];

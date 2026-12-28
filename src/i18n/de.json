@@ -651,5 +651,17 @@
   "services.1": "Lege deine Leistungen einmal an, in Stunden oder pauschal, und schreibe damit das Angebot.",
   "services.2": "Erfasse deine Arbeitszeit am Auftrag. Der Reiter Kosten vergleicht sie mit der Kalkulation.",
   "services.3": "Lege die Wartung als wiederkehrende Rechnung an. Ist sie fällig, steht sie auf der Startseite. Du prüfst sie und stellst sie aus.",
-  "services.guide": "Zum Handbuch"
+  "services.guide": "Zum Handbuch",
+  "factory.label": "Machbarkeitsnachweis",
+  "factory.title": "Eine Linie baut, der Auftrag zählt mit",
+  "factory.intro": "Links der Montageauftrag, rechts eine simulierte Montagezelle mit zwei Robotern. Niemand tippt etwas ab.",
+  "factory.1": "Der Auftrag sagt der Linie, wie viele Stück zu bauen sind.",
+  "factory.2": "Die Linie baut nur so viele Stück, wie Teile reserviert sind.",
+  "factory.3": "Jedes gute Stück steht Sekunden später als fertig im Auftrag, die verbrauchten Teile sind gebucht.",
+  "factory.limits": "Das ist ein Versuch mit Beispieldaten, keine fertige Maschinenanbindung. Die Linie ist simuliert, eine echte Steuerung war noch nicht angeschlossen.",
+  "factory.video": "Video: Ein Auftrag über sechs Stück von Anfang bis Ende, 73 Sekunden, ohne Ton",
+  "factory.try": "Selbst nachbauen",
+  "factory.credit": "Simulation: {0} ({1}). Unabhängige Demonstration, nicht mit dem Projekt verbunden und nicht von ihm empfohlen.",
+  "factory.license": "MIT-Lizenz",
+  "news.more": "Video ansehen"
 }
