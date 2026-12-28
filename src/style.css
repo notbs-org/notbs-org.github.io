@@ -32,7 +32,7 @@ a {
   clip-path: none;
   background: var(--surface);
   padding: 0.5rem;
-  z-index: 2;
+  z-index: 3;
 }
 header,
 footer,
@@ -56,6 +56,9 @@ footer {
   font-size: 0.9rem;
 }
 header {
+  /* Its transition name makes it a layer of its own: open menus go above the page. */
+  position: relative;
+  z-index: 2;
   border-block-end: 1px solid var(--edge);
 }
 footer {
