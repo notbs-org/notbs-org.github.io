@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.9",
+    "date": "2026-12-28",
+    "de": {
+      "title": "„Was fehlt“ stimmt auch bei Metern und Kilogramm",
+      "text": "Der Kundenauftrag zeigt fehlende Teile wieder vollständig, auch wenn sie in Metern oder Kilogramm geführt werden. Ändert jemand die Menge, ziehen „Was fehlt“ und „Versorgung“ im offenen Auftrag von selbst nach. Eine Bestellung, die noch ein Entwurf ist, heißt jetzt auch so."
+    },
+    "en": {
+      "title": "“What is missing” is right for metres and kilograms too",
+      "text": "The sales order shows all missing parts again, also those kept in metres or kilograms. When somebody changes the quantity, “What is missing” and “Supply” follow by themselves on the open order. A purchase order that is still a draft now says so."
+    }
+  },
+  {
     "version": "2026.12.28.8",
     "date": "2026-12-28",
     "de": {
