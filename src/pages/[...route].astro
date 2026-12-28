@@ -12,6 +12,7 @@ import ProductFlow from "../components/ProductFlow.astro";
 import ProductTour from "../components/ProductTour.astro";
 import News from "../components/News.astro";
 import Videos from "../components/Videos.astro";
+import VirtualFactory from "../components/VirtualFactory.astro";
 import CardIcon from "../components/CardIcon.astro";
 import { Picture } from "astro:assets";
 import { Content as ManifestDe } from "../manifest/de.md";
@@ -610,6 +611,7 @@ const knowledge = {
         </div>
       </section>
     )}
+    {page === "manufacturing" && <VirtualFactory locale={locale} />}
     {(page === "industries" || example || home) && (
       <section class="panel">
         <h2>{t("case.title")}</h2>

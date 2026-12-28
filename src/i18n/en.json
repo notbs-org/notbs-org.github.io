@@ -651,5 +651,17 @@
   "services.answer": "The quotation was calculated with 16 hours; it took 19. The order file shows the difference while the work is still going on. You can talk to the customer in time and calculate the next quotation better.",
   "services.1": "Set up your services once, by the hour or at a flat rate, and write the quotation with them.",
   "services.2": "Record your working time on the order. The Costs tab compares it with the calculation.",
-  "services.3": "Set up the maintenance as a recurring invoice. When it is due, it shows on the start page. You check it and issue it."
+  "services.3": "Set up the maintenance as a recurring invoice. When it is due, it shows on the start page. You check it and issue it.",
+  "factory.label": "Proof of concept",
+  "factory.title": "A line builds, the order keeps count",
+  "factory.intro": "On the left the assembly order, on the right a simulated assembly cell with two robots. Nobody types anything in. The program in the video is shown in German.",
+  "factory.1": "The order tells the line how many pieces to build.",
+  "factory.2": "The line builds only as many pieces as there are reserved parts for.",
+  "factory.3": "Seconds later each good piece is finished in the order and the parts it used are booked.",
+  "factory.limits": "This is an experiment with sample data, not a finished machine connection. The line is simulated; no real controller has been connected yet.",
+  "factory.video": "Video: an order for six pieces from start to finish, 73 seconds, no sound",
+  "factory.try": "Build it yourself",
+  "factory.credit": "Simulation: {0} ({1}). An independent demonstration, not affiliated with or endorsed by that project.",
+  "factory.license": "MIT License",
+  "news.more": "Watch the video"
 }

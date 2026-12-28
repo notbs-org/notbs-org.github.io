@@ -3,7 +3,7 @@
 // as scripts/releases.mjs read them from GitHub at build time.
 import news from "../news.json";
 import releases from "../releases.json";
-import { organization, path, translate, type Locale } from "../site";
+import { organization, path, translate, type Locale, type Page } from "../site";
 
 const { locale } = Astro.props as { locale: Locale };
 const t = (key: string) => translate(locale, `news.${key}`);
@@ -22,14 +22,26 @@ const link = (version: string) =>
 <section class="panel" aria-labelledby="news-list">
   <h2 id="news-list">{t("features")}</h2>
   <ul class="entry-list">
-    {news.map(({ version, date, [locale]: { title, text } }) => (
+    {news.map(({ version, page, anchor, date, [locale]: { title, text } }) => (
       <li>
         <p class="entry-meta">
-          <time datetime={date}>{day(date)}</time> · {t("since")}{" "}
-          <a href={link(version)}>{version}</a>
+          <time datetime={date}>{day(date)}</time>
+          {version && (
+            <>
+              {" "}
+              · {t("since")} <a href={link(version)}>{version}</a>
+            </>
+          )}
         </p>
         <h3>{title}</h3>
         <p>{text}</p>
+        {page && (
+          <p>
+            <a href={`${path(locale, page as Page)}#${anchor}`}>
+              {t("more")} →
+            </a>
+          </p>
+        )}
       </li>
     ))}
   </ul>

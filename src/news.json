@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-28",
+    "page": "manufacturing",
+    "anchor": "virtual-factory",
+    "de": {
+      "title": "Versuch: Eine Montagelinie meldet ihre Stücke selbst",
+      "text": "Eine simulierte Montagezelle mit zwei Robotern baut die Stücke eines Montageauftrags und meldet jedes fertige zurück. Ein Machbarkeitsnachweis mit Video, zum Nachbauen."
+    },
+    "en": {
+      "title": "Experiment: an assembly line reports its own pieces",
+      "text": "A simulated assembly cell with two robots builds the pieces of an assembly order and reports each finished one back. A proof of concept with a video, ready to rebuild."
+    }
+  },
+  {
     "version": "2026.12.28.9",
     "date": "2026-12-28",
     "de": {

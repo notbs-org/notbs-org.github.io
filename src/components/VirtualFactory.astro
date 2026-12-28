@@ -1,0 +1,67 @@
+---
+// Proof of concept from the virtual-factory repository. The video is a capture of
+// the simulator, whose own logo and name are not licensed: name it as the source
+// only, never show its logo.
+import { organization, translate, type Locale } from "../site";
+
+const { locale } = Astro.props as { locale: Locale };
+const t = (key: string) => translate(locale, `factory.${key}`);
+const simulator =
+  "https://github.com/Open-Industry-Project/Open-Industry-Project";
+const [before, between, after] = t("credit").split(/\{\d\}/);
+---
+
+<section
+  class="panel"
+  id="virtual-factory"
+  aria-labelledby="virtual-factory-title"
+>
+  <p class="eyebrow">{t("label")}</p>
+  <h2 id="virtual-factory-title">{t("title")}</h2>
+  <p>{t("intro")}</p>
+  <video
+    controls
+    playsinline
+    preload="none"
+    width="1600"
+    height="833"
+    poster="/videos/virtual-factory.webp"
+    aria-label={t("video")}
+  >
+    <source src="/videos/virtual-factory.mp4" type="video/mp4" />
+    <a href="/videos/virtual-factory.mp4">{t("video")}</a>
+  </video>
+  <ol>
+    {["1", "2", "3"].map((step) => (
+      <li>{t(step)}</li>
+    ))}
+  </ol>
+  <p>
+    <strong>{t("limits")}</strong>
+  </p>
+  <div class="buttons">
+    <a href={`${organization}/virtual-factory`}>{t("try")} →</a>
+  </div>
+  <p class="section-note">
+    {before}
+    <a href="https://www.openindustryproject.org/">Open Industry Project</a>
+    {between}
+    <a href={`${simulator}/blob/main/LICENSE`}>{t("license")}</a>
+    {after}
+  </p>
+</section>
+
+<style>
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1.25rem;
+    border: 1px solid var(--edge);
+    border-radius: var(--radius);
+    background: #142131;
+  }
+  section {
+    scroll-margin-top: 6rem;
+  }
+</style>
