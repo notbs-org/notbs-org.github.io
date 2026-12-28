@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.10",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Auch lange Stücklisten lassen sich prüfen",
+      "text": "Der Assistent prüft jetzt auch Stücklisten mit vielen Positionen auf Plausibilität. Fehlen bei einem Teil Preis und Lieferant, ist das ein Hinweis statt zwei. Wer keine Einkaufspreise sehen darf, erfährt, dass die Preise nicht geprüft wurden."
+    },
+    "en": {
+      "title": "Long bills of materials can be checked too",
+      "text": "The assistant now checks bills of materials with many lines for plausibility as well. A part without a price and a supplier is one finding instead of two. Someone who may not see purchase prices is told that prices were not checked."
+    }
+  },
+  {
     "date": "2026-12-28",
     "page": "manufacturing",
     "anchor": "virtual-factory",
