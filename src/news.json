@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.1",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Lange Stücklisten lassen sich wieder bestätigen",
+      "text": "Eine vorbereitete Stückliste mit vielen Positionen ließ sich nicht öffnen. Jetzt siehst du bis zu 100 Zeilen mit Artikelnummer und Menge, bevor du sie übernimmst. Und kurz nach Mitternacht rechnen Umsatz und überfällige Posten mit demselben Tag, der auf euren Rechnungen steht."
+    },
+    "en": {
+      "title": "Long bills of materials can be confirmed again",
+      "text": "A prepared bill of materials with many lines could not be opened. You now see up to 100 lines with article number and quantity before you apply it. And shortly after midnight, revenue and overdue items go by the same day that is on your invoices."
+    }
+  },
+  {
     "version": "2026.12.27.10",
     "date": "2026-12-27",
     "de": {
