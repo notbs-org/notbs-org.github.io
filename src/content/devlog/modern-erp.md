@@ -15,4 +15,4 @@ A customer orders ten units and only six are available. Should the system reserv
 
 [The planned order-to-procurement slice](https://github.com/notbs-org/core/issues/16) gives us a concrete scenario against which to review proposals. The current local interface only registers and retrieves articles; it does not yet demonstrate the order flow.
 
-The [UI foundation ADR](https://github.com/notbs-org/core/blob/main/docs/adr/0004-ui-foundation.md) is proposed. Join the [UI discussion](https://github.com/orgs/notbs-org/discussions/74) with a workflow, the failure states users should see and what should work with a keyboard.
+The [UI foundation ADR](https://github.com/notbs-org/core/blob/main/docs/adr/0004-ui-foundation.md) is proposed. Join the [discussions](https://github.com/notbs-org/core/discussions) with a workflow, the failure states users should see and what should work with a keyboard.

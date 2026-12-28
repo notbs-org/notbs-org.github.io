@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.5",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Geänderte Auftragsmenge fällt beim Montieren auf",
+      "text": "Ändert sich die Menge im Auftrag, während schon montiert wird, steht das jetzt am Montageauftrag und am Auftrag. Fertigmeldungen einer Maschine erscheinen zusammengefasst und nennen das angebundene Programm als Quelle. Der Assistent erfindet keine Belegnummern mehr, sondern fragt nach, welcher Beleg gemeint ist."
+    },
+    "en": {
+      "title": "A changed order quantity shows during assembly",
+      "text": "When the quantity of an order changes while it is being assembled, the assembly order and the order now say so. Pieces a machine reports are shown together and name the connected program as their source. The assistant no longer makes up document numbers; it asks which document you mean."
+    }
+  },
+  {
     "version": "2026.12.28.4",
     "date": "2026-12-28",
     "de": {

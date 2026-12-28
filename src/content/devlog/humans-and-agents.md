@@ -15,4 +15,4 @@ Start with a small issue and explicit acceptance criteria. Repository-specific [
 
 ## Product integration is a separate question
 
-The [semantic contracts ADR](https://github.com/notbs-org/core/blob/main/docs/adr/0003-semantic-contracts.md) accepts a draft description format, not a stable MCP implementation. A future agent gateway should use the same authorized operations as a person. Submit scenarios and approval boundaries in the [open integration discussion](https://github.com/orgs/notbs-org/discussions/76).
+The [semantic contracts ADR](https://github.com/notbs-org/core/blob/main/docs/adr/0003-semantic-contracts.md) accepts a draft description format, not a stable MCP implementation. A future agent gateway should use the same authorized operations as a person. Submit scenarios and approval boundaries in the [discussions](https://github.com/notbs-org/core/discussions).
