@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.12",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Der Assistent zählt bei langen Stücklisten richtig",
+      "text": "Hat eine Stückliste viele Hinweise, nennt der Assistent jetzt die Zahl aller Fehler und fehlenden Teile. Er sagt auch, ob Einkaufspreise geprüft wurden. „Weitere anzeigen“ öffnet die Analyse genau dieser Stückliste."
+    },
+    "en": {
+      "title": "The assistant counts long bills of materials correctly",
+      "text": "When a bill of materials has many findings, the assistant now gives the number of all errors and missing parts. It also says whether purchase prices were checked. “Show more” opens the analysis of exactly that bill of materials."
+    }
+  },
+  {
     "version": "2026.12.28.11",
     "date": "2026-12-28",
     "de": {
