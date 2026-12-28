@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.6",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Stücklisten in Metern und Kilogramm",
+      "text": "Kabel, Schläuche oder Granulat zählst du jetzt in ihrer eigenen Einheit, zum Beispiel 2,35 M je Stück. Die Menge läuft ohne Umrechnen von der Stückliste über Bedarf, Bestellung und Wareneingang bis ins Regal und in die Montage. Der Assistent und angebundene Programme können solche Stücklisten vorschlagen."
+    },
+    "en": {
+      "title": "Bills of materials in metres and kilograms",
+      "text": "Cable, hoses or granulate are now counted in their own unit, for example 2.35 M per piece. The quantity runs without conversion from the bill of materials through needs, purchase order and goods receipt to the shelf and into assembly. The assistant and connected programs can propose such bills of materials."
+    }
+  },
+  {
     "version": "2026.12.28.5",
     "date": "2026-12-28",
     "de": {
