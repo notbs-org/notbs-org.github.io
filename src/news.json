@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.13",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Eine Fertigmeldung zurücknehmen",
+      "text": "Ist im Montageauftrag ein Stück zu viel gemeldet, nimmst du die Meldung mit einem Klick und einem Grund zurück. Die Teile kommen zurück und sind wieder für den Auftrag reserviert, das Stück ist wieder offen. Lehnt das Lager eine Buchung ab, steht der Grund in klaren Worten da."
+    },
+    "en": {
+      "title": "Take back a piece reported finished",
+      "text": "If one piece too many was reported on an assembly order, you take the report back with one click and a reason. The parts come back and are reserved for the order again, and the piece is open again. When the inventory refuses a booking, the page says why in plain words."
+    }
+  },
+  {
     "version": "2026.12.28.12",
     "date": "2026-12-28",
     "de": {
