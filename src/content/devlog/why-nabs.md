@@ -17,4 +17,4 @@ The [first slice](https://github.com/notbs-org/core#run-the-first-slice) only re
 
 ## A useful first contribution
 
-Bring a fictional workflow from your industry. Tell us which records need to move between teams, what must stay private and who can correct a mistake. [Share it in GitHub Discussions](https://github.com/orgs/notbs-org/discussions/72).
+Bring a fictional workflow from your industry. Tell us which records need to move between teams, what must stay private and who can correct a mistake. [Share it in GitHub Discussions](https://github.com/notbs-org/core/discussions).
