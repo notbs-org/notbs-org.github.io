@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.28.4",
+    "date": "2026-12-28",
+    "de": {
+      "title": "Der Montageauftrag zeigt fertige Stücke von selbst",
+      "text": "Meldet jemand anderes oder eine Maschine ein Stück fertig, siehst du es im offenen Montageauftrag nach wenigen Sekunden, ohne neu zu laden. Und der Assistent antwortet auch dann weiter, wenn etwas, das er nachschlägt, nicht vorhanden ist."
+    },
+    "en": {
+      "title": "The assembly order shows finished pieces by itself",
+      "text": "When somebody else or a machine reports a finished piece, you see it in the open assembly order within seconds, without reloading. And the assistant keeps answering when something it looks up does not exist."
+    }
+  },
+  {
     "version": "2026.12.28.3",
     "date": "2026-12-28",
     "de": {
