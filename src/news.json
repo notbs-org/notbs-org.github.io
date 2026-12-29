@@ -1,5 +1,29 @@
 [
   {
+    "version": "2026.12.29.8",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Auslastung als Diagramm, Fotos bei der Arbeit",
+      "text": "Die Auslastung lässt sich als Diagramm ansehen. Beim Erfassen von Arbeit hängst du Fotos und Dateien gleich an. Fehlt beim Anlegen einer Artikelklasse ein Merkmal, legst du es im selben Formular an, und der Assistent kann ganze Artikelklassen vorbereiten. Findet er einen Servicefall, führt ein Klick dorthin. In der Arbeitszeit bedeutet 0730 jetzt 7:30 Stunden."
+    },
+    "en": {
+      "title": "Workload as a chart, photos with your work",
+      "text": "You can look at the workload as a chart. When you record work, you attach photos and files right away. If an attribute is missing while you add an article class, you create it in the same form, and the assistant can prepare whole article classes. When it finds a service case, one click takes you there. In working time, 0730 now means 7:30 hours."
+    }
+  },
+  {
+    "version": "2026.12.29.7",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Kunden mit Ansprechpartner einlesen",
+      "text": "Beim Einlesen von Kunden und Lieferanten kommen Ansprechpartner, E-Mail und Telefon gleich mit. Einen Servicefall legst du direkt in der Liste der Servicefälle an. Den Wareneingang buchst du immer auf derselben Seite, auch wenn du von einer Bestellung kommst."
+    },
+    "en": {
+      "title": "Import customers with their contact",
+      "text": "When you import customers and suppliers, contact, email and phone come along. You add a service case right in the list of service cases. Goods receipts are always booked on the same page, even when you come from a purchase order."
+    }
+  },
+  {
     "version": "2026.12.29.6",
     "date": "2026-12-29",
     "de": {
