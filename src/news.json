@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.5",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Alte und neue Einkaufswerte vor dem Import",
+      "text": "Liest du eine Artikelliste ein, zeigt die Vorschau Einkaufspreis, Lieferant und Lieferzeit mit altem und neuem Wert. Offene Vorschläge des Assistenten und deines KI-Programms beginnen mit Nummer und Name des Artikels. Bei der Prüfung einer Stückliste trennt der Assistent Fehler, Warnungen und Hinweise."
+    },
+    "en": {
+      "title": "Old and new purchase values before an import",
+      "text": "When you import a list of articles, the preview shows purchase price, supplier and lead time with the old and the new value. Open proposals of the assistant and your AI program begin with the number and name of the article. When it checks a bill of materials, the assistant tells errors, warnings and notes apart."
+    }
+  },
+  {
     "version": "2026.12.29.4",
     "date": "2026-12-29",
     "de": {
