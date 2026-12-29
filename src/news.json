@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.6",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Klarere Antworten und viele kleine Korrekturen",
+      "text": "Der Assistent unterscheidet jetzt, was ein Kunde wünscht und was bestätigt ist, und zählt Hinweise richtig. Preislisten mit Euro-Zeichen lassen sich einlesen, und die Vorschau zeigt auch alte und neue Verkaufspreise. Eine exportierte Bestandsliste kannst du ausfüllen und wieder als Zählung einlesen. Fehlt in einem Formular etwas, springt es zur richtigen Stelle. Auf dem Handy passen Auftrags- und Partnerakte auf den Bildschirm."
+    },
+    "en": {
+      "title": "Clearer answers and many small corrections",
+      "text": "The assistant now tells apart what a customer wishes and what is confirmed, and it counts notes correctly. Price lists with a euro sign can be imported, and the preview also shows old and new sales prices. You can fill in an exported stock list and read it back as a count. When something is missing in a form, it jumps to the right place. On the phone, the order file and the partner file fit the screen."
+    }
+  },
+  {
     "version": "2026.12.29.5",
     "date": "2026-12-29",
     "de": {

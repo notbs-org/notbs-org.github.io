@@ -1,0 +1,57 @@
+---
+// The connector from the solidcraft-connector repository. Its brand licence allows
+// showing the program in videos and naming it, not promoting anything with its logo.
+import { organization, translate, type Locale } from "../site";
+
+const { locale } = Astro.props as { locale: Locale };
+const t = (key: string) => translate(locale, `cad.${key}`);
+const video = `/videos/cad-${locale}`;
+const [before, after] = t("credit").split("{0}");
+---
+
+<section class="panel" id="cad" aria-labelledby="cad-title">
+  <p class="eyebrow">{t("label")}</p>
+  <h2 id="cad-title">{t("title")}</h2>
+  <p>{t("intro")}</p>
+  <video
+    controls
+    playsinline
+    preload="none"
+    width="1760"
+    height="904"
+    poster={`${video}.webp`}
+    aria-label={t("video")}
+  >
+    <source src={`${video}.mp4`} type="video/mp4" />
+    <a href={`${video}.mp4`}>{t("video")}</a>
+  </video>
+  <ul>
+    {["1", "2", "3"].map((point) => (
+      <li>{t(point)}</li>
+    ))}
+  </ul>
+  <p>{t("others")}</p>
+  <div class="buttons">
+    <a href={`${organization}/solidcraft-connector`}>{t("try")} →</a>
+  </div>
+  <p class="section-note">
+    {before}
+    <a href="https://solidcraft.io">SolidCraft</a>
+    {after}
+  </p>
+</section>
+
+<style>
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1.25rem;
+    border: 1px solid var(--edge);
+    border-radius: var(--radius);
+    background: #142131;
+  }
+  section {
+    scroll-margin-top: 6rem;
+  }
+</style>

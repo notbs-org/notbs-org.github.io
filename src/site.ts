@@ -5,7 +5,6 @@ export const languages = { de: "Deutsch", en: "English" };
 export type Locale = keyof typeof catalogs;
 export const pages = [
   "home",
-  "vision",
   "demos",
   "news",
   "docs",

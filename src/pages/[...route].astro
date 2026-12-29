@@ -5,14 +5,13 @@ import ProjectData from "../components/ProjectData.astro";
 import ContributorWall from "../components/ContributorWall.astro";
 import Community from "../components/Community.astro";
 import Article from "../components/Article.astro";
-import AnswerFirst from "../components/AnswerFirst.astro";
 import LiveDemo from "../components/LiveDemo.astro";
 import Workflow from "../components/Workflow.astro";
-import ProductFlow from "../components/ProductFlow.astro";
 import ProductTour from "../components/ProductTour.astro";
 import News from "../components/News.astro";
 import Videos from "../components/Videos.astro";
 import VirtualFactory from "../components/VirtualFactory.astro";
+import CadConnection from "../components/CadConnection.astro";
 import CardIcon from "../components/CardIcon.astro";
 import { Picture } from "astro:assets";
 import { Content as ManifestDe } from "../manifest/de.md";
@@ -127,17 +126,20 @@ const german = locale === "de";
 const heroShot = german ? orderFileHeroDe : orderFileHero;
 const boardShot = german ? orderBoardDe : orderBoard;
 const entries = page === "devlog" ? await posts(locale) : [];
-const roadmapSteps = [
-  "available",
-  "available",
-  "available",
-  "available",
-  "available",
-  "available",
-  "available",
-  "available",
-  "available",
-] as const;
+const roadmap = {
+  next: ["now", "next", "then"],
+  done: [
+    "sales",
+    "purchase",
+    "money",
+    "assembly",
+    "actuals",
+    "assistant",
+    "service",
+    "workload",
+    "install",
+  ],
+} as const;
 const knowledge = {
   title: t("knowledge.title"),
   intro: t("knowledge.intro"),
@@ -321,28 +323,14 @@ const knowledge = {
         </section>
         <Workflow {locale} />
         <ProductTour {locale} />
-        <section class="panel outlook" aria-labelledby="outlook-title">
-          <p class="eyebrow">{t("outlook.label")}</p>
-          <h2 id="outlook-title">{t("outlook.title")}</h2>
-          <p>{t("outlook.intro")}</p>
-          <div class="outlook-grid">
-            <ProductFlow {locale} />
-            <article>
-              <p class="eyebrow">{t("work.batch.label")}</p>
-              <h3>{t("work.batch.question")}</h3>
-              <p>{t("work.batch.text")}</p>
-              <p class="section-note">
-                <a href={path(locale, "vision")}>{t("outlook.link")} →</a>
-              </p>
-            </article>
-          </div>
-        </section>
         <section class="panel" aria-labelledby="showcase-title">
           <h2 id="showcase-title">{t("showcase.start")}</h2>
           <ul class="cards">
             <li>
-              <a href={path(locale, "vision")}>{t("showcase.vision")} →</a>
-              <p>{t("showcase.visionText")}</p>
+              <a href={`${path(locale, "machine-building")}#cad`}>
+                {t("showcase.connect")} →
+              </a>
+              <p>{t("showcase.connectText")}</p>
             </li>
             <li>
               <a href={path(locale, "demos")}>{t("nav.demos")} →</a>
@@ -437,22 +425,6 @@ const knowledge = {
       <article class="article manifesto">
         <Manifest />
       </article>
-    )}
-    {page === "vision" && (
-      <>
-        <AnswerFirst {locale} />
-        <section class="panel">
-          <h2>{t("principles")}</h2>
-          <ul class="cards">
-            {group("principle").map((key) => (
-              <li>
-                <CardIcon name={key} />
-                {t(key)}
-              </li>
-            ))}
-          </ul>
-        </section>
-      </>
     )}
     {page === "demos" && (
       <>
@@ -611,6 +583,7 @@ const knowledge = {
         </div>
       </section>
     )}
+    {page === "machine-building" && <CadConnection locale={locale} />}
     {page === "manufacturing" && <VirtualFactory locale={locale} />}
     {(page === "industries" || example || home) && (
       <section class="panel">
@@ -638,33 +611,49 @@ const knowledge = {
       </ul>
     )}
     {page === "roadmap" && (
-      <section class="panel" aria-labelledby="first-goal">
-        <h2 id="first-goal">{t("road.goal.title")}</h2>
-        <p>{t("road.goal.intro")}</p>
-        <ol class="entry-list stage-grid">
-          {roadmapSteps.map((state, index) => (
-            <li>
-              <h3>
-                {index} · {t(`road.step.${index}.title`)}
-              </h3>
-              <p>
-                <span class:list={["capability", state]}>
-                  {t(`road.step.${index}.state`)}
-                </span>
-              </p>
-              <p>{t(`road.step.${index}.detail`)}</p>
-            </li>
-          ))}
-        </ol>
-        <h3>{t("road.later.title")}</h3>
-        <p>{t("road.later.text")}</p>
-        <p>
-          <a href={`${repo}/blob/main/ROADMAP.md`}>{t("road.source")} ↗</a> ·{" "}
-          <a href={`${path(locale, "community")}#questions`}>
-            {t("nav.questions")} →
-          </a>
-        </p>
-      </section>
+      <>
+        <section class="panel" aria-labelledby="road-next">
+          <h2 id="road-next">{t("road.next.title")}</h2>
+          <ol class="entry-list">
+            {roadmap.next.map((key) => (
+              <li>
+                <p>
+                  <span
+                    class:list={[
+                      "capability",
+                      key === "now" ? "active" : "planned",
+                    ]}
+                  >
+                    {t(`road.${key}.state`)}
+                  </span>
+                </p>
+                <h3>
+                  {t(key === "next" ? "road.next.goal" : `road.${key}.title`)}
+                </h3>
+                <p>{t(`road.${key}.text`)}</p>
+              </li>
+            ))}
+          </ol>
+          <p>{t("road.next.note")}</p>
+        </section>
+        <section class="panel" aria-labelledby="road-done">
+          <h2 id="road-done">{t("road.done.title")}</h2>
+          <ul class="entry-list stage-grid">
+            {roadmap.done.map((key) => (
+              <li>
+                <h3>{t(`road.done.${key}.title`)}</h3>
+                <p>{t(`road.done.${key}.text`)}</p>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a href={`${repo}/blob/main/ROADMAP.md`}>{t("road.source")} ↗</a> ·{" "}
+            <a href={`${path(locale, "community")}#questions`}>
+              {t("nav.questions")} →
+            </a>
+          </p>
+        </section>
+      </>
     )}
     {page === "contribute" && (
       <>
