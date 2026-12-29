@@ -566,7 +566,12 @@ header nav a.header-cta:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: 0.75rem;
-  margin-block: 1.25rem 0;
+  margin-block: 1.25rem;
+}
+@media (min-width: 900px) {
+  .stage-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 .stage-grid > li {
   border: 1px solid var(--edge);
@@ -856,21 +861,6 @@ header nav a.header-cta:hover {
 }
 .free-forever p {
   color: var(--ink);
-}
-.outlook-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: clamp(1.25rem, 4vw, 3rem);
-  align-items: start;
-  margin-block-start: 1.4rem;
-}
-.outlook-grid h3 {
-  margin: 0.3rem 0 0.6rem;
-}
-@media (max-width: 900px) {
-  .outlook-grid {
-    grid-template-columns: 1fr;
-  }
 }
 .on-dark {
   display: none;

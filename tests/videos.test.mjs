@@ -10,6 +10,9 @@ test("every video has both languages, a poster and a small file", async () => {
   );
   // One recording from the virtual-factory repository, in German for both languages.
   const expected = ["virtual-factory.mp4", "virtual-factory.webp"];
+  // One recording from the solidcraft-connector repository, captions in both languages.
+  for (const lang of ["de", "en"])
+    expected.push(`cad-${lang}.mp4`, `cad-${lang}.webp`);
   for (const [id, languages] of Object.entries(videos))
     for (const lang of ["de", "en"]) {
       const { title, seconds, steps } = languages[lang];

@@ -8,6 +8,7 @@ export default defineConfig({
     sitemap({
       filter: (url) =>
         !new URL(url).pathname.startsWith("/de/") &&
+        !new URL(url).pathname.endsWith("/vision/") &&
         !/\/docs\/\d{4}\.\d+\.\d+\.\d+\//.test(new URL(url).pathname) &&
         !Object.keys(renamedGuides).some((old) =>
           new URL(url).pathname.endsWith(`/docs/${old}/`),
