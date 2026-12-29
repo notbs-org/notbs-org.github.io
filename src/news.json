@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.4",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Einkaufsdaten vorhandener Artikel vorschlagen lassen",
+      "text": "Der Assistent und dein eigenes KI-Programm schlagen jetzt auch für vorhandene Artikel Lieferant, Einkaufspreis und Lieferzeit vor. Du siehst den alten und den neuen Wert nebeneinander und bestätigst. Einkaufspreise sieht und ändert nur, wer das Recht dafür hat."
+    },
+    "en": {
+      "title": "Purchase conditions of existing articles as a proposal",
+      "text": "The assistant and your own AI program now propose supplier, purchase price and lead time for existing articles too. You see the old and the new value next to each other and confirm. Only people with the right for it see and change purchase prices."
+    }
+  },
+  {
     "version": "2026.12.29.3",
     "date": "2026-12-29",
     "de": {
