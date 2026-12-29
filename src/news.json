@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.2",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Gezählte Teile gehen an wartende Aufträge",
+      "text": "Zählst du ein Teil zum ersten Mal, bekommen es sofort die Aufträge, die schon darauf warten, der früheste Liefertermin zuerst. Der Assistent sagt jetzt dazu, wenn er nur einen Teil einer langen Liste gesehen hat, und nennt zu jedem Wochentag das richtige Datum."
+    },
+    "en": {
+      "title": "Counted parts go to the orders waiting for them",
+      "text": "When you count a part for the first time, the orders already waiting for it get it at once, the earliest delivery date first. The assistant now says when it has seen only a part of a long list, and gives the right date for each weekday."
+    }
+  },
+  {
     "version": "2026.12.29.1",
     "date": "2026-12-29",
     "de": {
