@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.3",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Nächste freie Artikelnummer und eine Rolle für die Konstruktion",
+      "text": "Beim Anlegen eines Artikels schlägt ein Knopf im Nummernfeld die nächste freie Nummer vor. Die neue Rolle Konstruktion darf Artikel und Entwürfe von Stücklisten anlegen, aber nichts freigeben; sie passt auch für ein angebundenes CAD-Programm. Der Stücklistenimport bringt jetzt auch das Nettogewicht mit."
+    },
+    "en": {
+      "title": "The next free article number and a role for engineering",
+      "text": "When you create an article, a button in the number field proposes the next free number. The new role Engineering can create articles and draft bills of materials but releases nothing; it also suits a connected CAD program. The import of a bill of materials now brings the net weight as well."
+    }
+  },
+  {
     "version": "2026.12.29.2",
     "date": "2026-12-29",
     "de": {
