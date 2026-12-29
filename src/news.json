@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.29.1",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Der Assistent antwortet genauer",
+      "text": "Der Assistent unterscheidet, was Kunden dir schulden und was du Lieferanten schuldest, und sucht keinen Lieferanten mehr selbst aus. Notizen mit Wiedervorlage, die er vorbereitet, speicherst du mit einem Klick. Die Prüfung einer Stückliste sagt dir jetzt auch, wenn die Materialkosten wegen eines fehlenden Preises nicht verglichen wurden."
+    },
+    "en": {
+      "title": "The assistant answers more exactly",
+      "text": "The assistant tells apart what customers owe you and what you owe suppliers, and no longer picks a supplier by itself. Notes with a reminder that it prepares are saved with one click. The check of a bill of materials now also tells you when the material cost was not compared because a price is missing."
+    }
+  },
+  {
     "version": "2026.12.28.14",
     "date": "2026-12-28",
     "de": {
