@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.12",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Arbeitszeit auf den Arbeitsschritt",
+      "text": "Arbeitszeit kannst du jetzt auf einen Arbeitsschritt des Auftrags buchen: mit der Uhr am Schritt oder beim Eintragen der Stunden. Es bleibt freiwillig. Am Auftrag stehen geplante und gebuchte Stunden je Schritt nebeneinander, und du siehst, wo es länger dauert als gedacht."
+    },
+    "en": {
+      "title": "Working time on the work step",
+      "text": "You can now book working time on a work step of an order: with the clock beside the step or when you enter the hours. It stays optional. The order shows planned and booked hours for each step side by side, so you see where it takes longer than planned."
+    }
+  },
+  {
     "version": "2026.12.30.11",
     "date": "2026-12-30",
     "de": {
