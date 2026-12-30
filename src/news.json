@@ -1,5 +1,41 @@
 [
   {
+    "version": "2026.12.30.1",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Der Assistent liest die Auftragsakte",
+      "text": "Frag nach einem Auftrag, und der Assistent schaut in die Akte: Wareneingänge, Mails, Lieferungen, Rechnungen und Zahlungen mit Tag und Person. Was dort nicht steht, sagt er dazu, zum Beispiel ob die Ware beim Kunden angekommen ist. Die Liste der Wareneingänge findet eine Lieferung auch über die Bestätigungsnummer des Lieferanten."
+    },
+    "en": {
+      "title": "The assistant reads the order file",
+      "text": "Ask about an order, and the assistant looks into its file: goods receipts, mails, deliveries, invoices and payments with day and person. It says what is not recorded there, for example whether the goods reached the customer. The list of goods receipts also finds a delivery by the supplier's confirmation number."
+    }
+  },
+  {
+    "version": "2026.12.29.10",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Der nächste Schritt steht am Beleg",
+      "text": "Angebot, Auftragsakte, Einkauf und Lager zeigen deutlicher, was als Nächstes dran ist, mit dem passenden Knopf direkt daneben. Verlässt du im Angebot das Artikelfeld nach dem Tippen, springt es nicht mehr auf den alten Artikel zurück."
+    },
+    "en": {
+      "title": "The next step stands on the record",
+      "text": "Quotation, order file, purchasing and warehouse show more clearly what comes next, with the right button beside it. When you type in the article field of a quotation and leave it, it no longer falls back to the old article."
+    }
+  },
+  {
+    "version": "2026.12.29.9",
+    "date": "2026-12-29",
+    "de": {
+      "title": "Kalkulieren mit Artikeln und Vorlagen",
+      "text": "In einer Kalkulation wählst du jetzt auch Artikel, die mit ins Angebot gehen; freier Text bleibt möglich. Eine fertige Kalkulation speicherst du als Vorlage, etwa für eine Sondermaschine oder eine Schweißzelle. Montageaufträge sind nach Liefertermin sortiert und zeigen, wie viele Stück baubar sind und worauf sie warten. Die Artikelliste filtert nach Baugruppen."
+    },
+    "en": {
+      "title": "Calculate with articles and templates",
+      "text": "In a calculation you can now also choose articles that go into the quotation; free text is still possible. Save a finished calculation as a template, for example for a special machine or a welding cell. Assembly orders are sorted by delivery date and show how many pieces can be built and what they wait for. The article list filters by assemblies."
+    }
+  },
+  {
     "version": "2026.12.29.8",
     "date": "2026-12-29",
     "de": {
