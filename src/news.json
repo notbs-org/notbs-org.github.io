@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.7",
+    "date": "2026-12-30",
+    "de": {
+      "title": "KI-Budget selbst festlegen",
+      "text": "Eine einzige Einstellung begrenzt jetzt, was die KI im Monat kosten darf. Sie gilt in Not Another Business System und im Modell-Gateway. Die feste Grenze von 20 EUR für öffentliche Demos gibt es nicht mehr. Die Rolle Konstruktion darf Artikel klassifizieren und ihre Merkmale ausfüllen, auch über ein angeschlossenes Programm."
+    },
+    "en": {
+      "title": "Set your own AI budget",
+      "text": "One setting now limits what the AI may cost per month. It applies in Not Another Business System and in the model gateway. The fixed limit of EUR 20 for public demos is gone. The role Engineering may classify articles and fill in their attributes, also through a connected program."
+    }
+  },
+  {
     "version": "2026.12.30.6",
     "date": "2026-12-30",
     "de": {
