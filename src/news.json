@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.14",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Maschine und Baugruppen in einem Vorschlag",
+      "text": "Dein KI-Programm schlägt eine Maschine jetzt mit allen Baugruppen auf einmal vor, und du bestätigst einmal. In der Kalkulation bleiben Preis und Marge immer im Blick. Schon während du kalkulierst, spielst du durch, wie der Auftrag in die Fertigung passt. Der Assistent nennt zu einem Datum den richtigen Wochentag, merkt, wenn ein Auftrag einem anderen Kunden gehört, und verwirft bei Nachfragen keine belegten Antworten mehr."
+    },
+    "en": {
+      "title": "Machine and assemblies in one proposal",
+      "text": "Your AI program now proposes a machine with all its assemblies at once, and you confirm once. In the calculation, price and margin always stay in view. While you still calculate, you can try out how the order fits into production. The assistant names the right weekday for a date, notices when an order belongs to another customer, and no longer throws away the backed part of an answer to a follow-up question."
+    }
+  },
+  {
     "version": "2026.12.30.13",
     "date": "2026-12-30",
     "de": {
