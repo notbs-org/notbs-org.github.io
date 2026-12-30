@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.5",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Reststunden nach fertigen Stücken",
+      "text": "Sind bei einem begonnenen Arbeitsschritt schon Stücke fertig, rechnet die Auslastung die übrigen Stunden daraus. Vorher zählte sie nur die Tage seit dem Beginn. Der Auftragsdurchlauf fragt für reservierte Teile und Teile in Montage weniger ab. Mit Sprachsteuerung erreichst du jetzt auch den Knopf „Fertig“ eines erledigten Schritts."
+    },
+    "en": {
+      "title": "Hours left by finished pieces",
+      "text": "Once pieces of a begun work step are finished, the workload works out the hours left from them. Before, it counted only the days since the start. The order flow reads less for parts that are reserved or in assembly. Voice control now also reaches the button “Done” of a finished step."
+    }
+  },
+  {
     "version": "2026.12.30.4",
     "date": "2026-12-30",
     "de": {
