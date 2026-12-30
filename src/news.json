@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.6",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Kundennummer finden, Durchlauf schneller",
+      "text": "Der Assistent findet jetzt die Mail, in der ein Kunde seine eigene Bestellnummer nennt, und damit deinen Auftrag dazu. Teile in Montage nennt er mit einem gerechneten Datum statt wie fertig. Der Auftragsdurchlauf öffnet schneller, und Aufträge mit zu später Arbeit bleiben immer sichtbar. Ein abgeschlossener Auftrag zeigt in der Prozessleiste „erledigt“ statt „in Arbeit“."
+    },
+    "en": {
+      "title": "Customer numbers found, a faster order flow",
+      "text": "The assistant now finds the mail in which a customer names their own order number, and with it your order. For parts in assembly it gives a calculated date instead of making them sound finished. The order flow opens faster, and orders whose work ends too late always stay visible. A finished order now reads as done in its process bar instead of in progress."
+    }
+  },
+  {
     "version": "2026.12.30.5",
     "date": "2026-12-30",
     "de": {
