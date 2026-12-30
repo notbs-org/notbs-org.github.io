@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.9",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Aufträge durchspielen, bevor du entscheidest",
+      "text": "Unter Fertigung → Auslastung → Durchspielen ziehst du Aufträge in eine andere Woche, nimmst ein Angebot mit dazu oder gibst einer Maschinengruppe mehr Stunden. Du siehst sofort, welcher Auftrag dann wann fertig wird, und vergleichst bis zu drei Möglichkeiten. Gespeichert wird erst, wenn du eine übernimmst."
+    },
+    "en": {
+      "title": "Try orders out before you decide",
+      "text": "Under Manufacturing → Workload → Try out you drag orders into another week, take a quotation along or give a machine group more hours. You see at once when each order would be done, and compare up to three ways. Nothing is saved until you take one over."
+    }
+  },
+  {
     "version": "2026.12.30.8",
     "date": "2026-12-30",
     "de": {
