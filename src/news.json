@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.10",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Klarere nächste Schritte im Alltag",
+      "text": "Eine Lieferantenrechnung mit Abweichung führt dich zuerst zur Abweichung statt zur Freigabe. Beim Korrigieren des Bestands steht dabei, dass der ganze Bestand zählt, und du kommst direkt zur Zählung eines einzelnen Platzes. Hängt ein Auftrag an einer späten Bestellung, öffnet ein Knopf genau diese Bestellung. Die Auslastung meldet weniger Aufträge zu Unrecht als verspätet. Dazu kommen viele kleine Korrekturen."
+    },
+    "en": {
+      "title": "Clearer next steps in daily work",
+      "text": "A supplier invoice with a deviation leads you to the deviation first, not to the approval. When you correct stock, the page says that the whole stock counts, and takes you straight to counting a single location. If an order waits for a late purchase order, a button opens that purchase order. The workload calls fewer orders late that are in time. Many small corrections come with it."
+    }
+  },
+  {
     "version": "2026.12.30.9",
     "date": "2026-12-30",
     "de": {

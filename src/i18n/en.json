@@ -600,7 +600,7 @@
   "road.done.service.title": "Product file",
   "road.done.service.text": "Every delivered machine with its parts, its history and its service cases.",
   "road.done.workload.title": "Workload",
-  "road.done.workload.text": "See per week how full machines and workplaces are.",
+  "road.done.workload.text": "See per week how full machines and workplaces are, and try decisions out before you take them.",
   "road.done.install.title": "Your own installation",
   "road.done.install.text": "On your own server with a few commands, updates at the press of a button.",
   "cad.label": "Connection",

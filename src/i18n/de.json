@@ -600,7 +600,7 @@
   "road.done.service.title": "Produktakte",
   "road.done.service.text": "Jede ausgelieferte Maschine mit ihren Teilen, ihrer Geschichte und ihren Servicefällen.",
   "road.done.workload.title": "Auslastung",
-  "road.done.workload.text": "Je Woche sehen, wie voll Maschinen und Arbeitsplätze sind.",
+  "road.done.workload.text": "Je Woche sehen, wie voll Maschinen und Arbeitsplätze sind, und Entscheidungen vorher durchspielen.",
   "road.done.install.title": "Eigene Installation",
   "road.done.install.text": "Mit wenigen Befehlen auf dem eigenen Server, Updates per Knopfdruck.",
   "cad.label": "Anbindung",
