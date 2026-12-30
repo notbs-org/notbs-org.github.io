@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.3",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Arbeitsschritte: begonnen, weggegeben und Zeit je Stück",
+      "text": "In der Auslastung meldest du einen Arbeitsschritt mit einem Klick als begonnen, bei Fremdarbeit als weggegeben. NABS zählt dann nur noch, was übrig ist, und ein Teil, das seit einer Woche beim Härten ist, macht den Auftrag nicht mehr grundlos zu spät. Statt einer festen Stundenzahl kannst du Rüstzeit und Zeit je Stück angeben, dann folgen die Stunden der Menge. Der Kontakt sagt jetzt, wenn eine Telefonnummer nicht stimmt."
+    },
+    "en": {
+      "title": "Work steps: started, sent away and time per piece",
+      "text": "In the workload you report a work step as started with one click, or as sent away for work outside. NABS then counts only what is left, and a part that has been at the hardening shop for a week no longer makes the order late for no reason. Instead of a fixed number of hours you can give a setup time and a time per piece, so the hours follow the quantity. The contact form now says when a phone number is wrong."
+    }
+  },
+  {
     "version": "2026.12.30.2",
     "date": "2026-12-30",
     "de": {
