@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.11",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Artikel in Schritten anlegen, Lager in Ansichten",
+      "text": "Einen neuen Artikel legst du jetzt in Schritten an: zuerst Nummer und Bezeichnung, der Rest ist freiwillig. Die Lagerseite zeigt Bestand, Journal, Zählungen und Struktur getrennt. Wer an der Maschine steht, kann melden, was begonnen und fertig ist, ohne den Plan ändern zu dürfen; dafür gibt es die Rolle Werkstatt. Beim Durchspielen siehst du auch, wie viele Tage eine Möglichkeit gewinnt."
+    },
+    "en": {
+      "title": "New articles in steps, the warehouse in views",
+      "text": "You now create an article in steps: number and name first, everything else is optional. The warehouse page shows stock, journal, counts and layout separately. People at the machine can report what is started and done without being allowed to change the plan; the role Workshop is made for that. Trying out a plan also shows how many days a way gains."
+    }
+  },
+  {
     "version": "2026.12.30.10",
     "date": "2026-12-30",
     "de": {
