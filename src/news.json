@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.13",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Ersatzteile, Wartungsverträge und „Bitte prüfen“",
+      "text": "Ein Ersatzteil bestellst du jetzt direkt aus der Produktakte, und aus erfasster Arbeit wird mit einem Klick ein Auftrag. Eine Maschine bekommt ein Wartungsintervall, NABS erinnert dich 30 Tage vorher. Ein Wartungsvertrag nennt seine Maschinen, damit niemand Arbeit doppelt berechnet. Lieferungen tragen Sendungsnummern. In der Fertigung listet „Bitte prüfen“ Meldungen, die nicht zusammenpassen, der Meister korrigiert Zeiten anderer nachvollziehbar, und an jedem Auftrag steht, wie viele Tage er noch Luft hat."
+    },
+    "en": {
+      "title": "Spare parts, maintenance contracts and “Please check”",
+      "text": "You now order a spare part straight from the product file, and recorded work becomes an order with one click. A machine gets a maintenance interval, and NABS reminds you 30 days ahead. A maintenance contract names its machines, so nobody bills work twice. Deliveries carry tracking numbers. In production, “Please check” lists reports that do not fit together, a foreman corrects the times of others with a visible history, and every order shows how many days it has to spare."
+    }
+  },
+  {
     "version": "2026.12.30.12",
     "date": "2026-12-30",
     "de": {
