@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.4",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Klare Köpfe, echte Schritte und die Stufe Fertigung",
+      "text": "Auftrag, Angebot, Rechnung, Bestellung, Lieferantenrechnung und Montageauftrag zeigen oben Status, Betrag und eine Hauptaktion. Kontoauszug und Export für den Steuerberater führen dich in drei nummerierten Schritten. Im Auftragsdurchlauf stehen Aufträge, die ihr gerade fertigt, in der neuen Stufe Fertigung. Enden die Arbeitsschritte zu spät für den Liefertermin, ist der Auftrag dort als gefährdet markiert. Im Auftrag steht der Bereich, auf den er wartet, als Erstes, und die Angebotsliste zeigt, wenn eine neue Version in Arbeit ist."
+    },
+    "en": {
+      "title": "Clear heads, real steps and a Production stage",
+      "text": "Orders, quotations, invoices, purchase orders, supplier invoices and assembly orders show their status, amount and one main action at the top. The bank statement and the export for the tax advisor lead you through three numbered steps. In the order flow, orders you are making stand in the new Production stage. If their work steps end too late for the delivery date, the order is marked as at risk there. An order shows the area it is waiting for first, and the quotation list says when a new version is being written."
+    }
+  },
+  {
     "version": "2026.12.30.3",
     "date": "2026-12-30",
     "de": {
