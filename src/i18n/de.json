@@ -611,6 +611,9 @@
   "cad.3": "Merkmale wie Werkstoff oder Traglast lassen sich auf beiden Seiten pflegen. Nichts wandert ohne Klick.",
   "cad.others": "Du nutzt ein anderes CAD-Programm? Stücklisten kannst du auch als Datei importieren, und die Schnittstelle ist offen für weitere Anbindungen.",
   "cad.video": "Video: Preis und Merkmal ändern sich auf beiden Seiten, 76 Sekunden, ohne Ton, mit Untertiteln",
+  "cad.parts.title": "Ein Teil läuft aus, der Ersatz ist schon da",
+  "cad.parts.text": "Der Einkauf setzt ein Getriebe auf „Auslaufend“. Wer konstruiert, sieht die Warnung und den passenden Ersatz, und ab wann alle Teile da sein könnten.",
+  "cad.parts.video": "Video: Ein Getriebe läuft aus und wird in der Konstruktion ersetzt, 89 Sekunden, ohne Ton, mit Untertiteln",
   "cad.try": "Anbindung herunterladen",
   "cad.credit": "{0} ist eine Marke ihres Inhabers. Die Anbindung ist ein unabhängiges Projekt von uns.",
   "road.next.goal": "Anbindungen an andere Programme"

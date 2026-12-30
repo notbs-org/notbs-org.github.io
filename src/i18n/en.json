@@ -611,6 +611,9 @@
   "cad.3": "Attributes such as material or load capacity can be kept up on either side. Nothing crosses without a click.",
   "cad.others": "You use another CAD program? Bills of materials can also be imported as a file, and the interface is open for more connections.",
   "cad.video": "Video: a price and an attribute change on both sides, 76 seconds, no sound, with captions; the screens are in German",
+  "cad.parts.title": "A part is phased out, its replacement is already there",
+  "cad.parts.text": "Purchasing marks a gearbox as being phased out. Whoever designs sees the warning and the right replacement, and the day all parts could be there.",
+  "cad.parts.video": "Video: a gearbox is phased out and replaced in the design, 89 seconds, no sound, with captions; the screens are in German",
   "cad.try": "Download the connector",
   "cad.credit": "{0} is a trademark of its owner. The connector is an independent project of ours.",
   "road.next.goal": "Connections to other programs"
