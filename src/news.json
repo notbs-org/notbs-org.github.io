@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.30.8",
+    "date": "2026-12-30",
+    "de": {
+      "title": "Die Auslastung kennt die Warteschlange",
+      "text": "Vor jeder Maschinengruppe kommt zuerst dran, was zuerst fällig ist. Aufträge, die hinter anderen warten, zeigt die Auslastung jetzt als zu spät und nennt die Stelle, an der sie warten. Steht eine Maschine, meldest du das mit einem Klick, und ihre Stunden fehlen, bis sie wieder läuft. Sind beim Fertigmelden noch Arbeitsschritte offen, fragt NABS nach."
+    },
+    "en": {
+      "title": "The workload knows the queue",
+      "text": "Every machine group takes first what is due first. The workload now shows orders that wait behind others as too late and names where they wait. If a machine stands still, you report it with a click, and its hours are missing until it runs again. If work steps are still open when you report pieces finished, NABS asks."
+    }
+  },
+  {
     "version": "2026.12.30.7",
     "date": "2026-12-30",
     "de": {
