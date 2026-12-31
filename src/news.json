@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.10",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Schichten: einmal benennen, dann nur noch antippen",
+      "text": "Unter Auslastung → Schichten legst du eure Schichten einmal an, zum Beispiel Früh, Spät und Nacht mit Beginn, Ende und Pause. In jeder Maschinengruppe tippst du an, an welchen Tagen sie in welcher Schicht arbeitet; die Stunden rechnet NABS aus. Steht eine Maschine nachts, wenn ohnehin niemand arbeitet, fehlt keine Kapazität. Wer ohne Schichten arbeitet, trägt weiter nur Stunden ein. Außerdem stehen in Kalkulation, Stücklistenvergleich, Arbeitszeit und Lieferantenrechnung jetzt überall Währung oder Einheit, und ein von Hand geänderter Angebotspreis wird genannt, bevor die Kalkulation ihn ersetzt."
+    },
+    "en": {
+      "title": "Shifts: name them once, then just tap",
+      "text": "Under Workload → Shifts you name your shifts once, for example Early, Late and Night with start, end and break. In each machine group you tap on which days it works in which shift; NABS works out the hours. A machine that stands still at night, when nobody works anyway, costs no capacity. If you do not work in shifts, you keep entering hours only. Calculation, parts list comparison, working time and supplier invoice now show the currency or unit everywhere, and a quotation price changed by hand is named before the calculation replaces it."
+    }
+  },
+  {
     "version": "2026.12.31.9",
     "date": "2026-12-31",
     "de": {
