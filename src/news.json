@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.8",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Angebot neu erzeugen, ohne einen Rabatt zu verlieren",
+      "text": "Erzeugst du ein Angebot noch einmal aus der Kalkulation, nennt NABS vorher jeden Rabatt und jeden Text, der dabei verloren ginge, und fragt nach. Ein Liefertermin in der Vergangenheit fällt auf, bevor die Annahme gespeichert ist. Der Assistent nennt zu gefundenen Artikeln die Klasse und bei neuen Artikelklassen die Pflichtangaben."
+    },
+    "en": {
+      "title": "Write an offer again without losing a discount",
+      "text": "When you write an offer from its calculation again, NABS first names every discount and text that would be lost, and asks. A delivery date in the past is caught before the acceptance is saved. The assistant names the class of the articles it finds and the required attributes of new article classes."
+    }
+  },
+  {
     "version": "2026.12.31.7",
     "date": "2026-12-31",
     "de": {
