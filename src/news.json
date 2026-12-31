@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.1",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Nachtschicht, Verlauf und Umlaute",
+      "text": "Die Werkstatt sieht direkt nach Mitternacht den Plan des neuen Tages. Hat jemand deine Arbeitszeit korrigiert, bleibt der Verlauf stehen, auch wenn du die Zeit danach entfernst. Die Dokumentensuche findet „Prüfbericht“ auch als „Pruefbericht“. Beim Import und am Artikel schreibst du Länder mit ihrem Namen. Und das Auftragsboard sagt, wenn es Termine nicht prüfen konnte, weil dir ein Recht fehlt."
+    },
+    "en": {
+      "title": "Night shift, history and umlauts",
+      "text": "Right after midnight the workshop sees the plan of the new day. When somebody corrected your working time, its history stays, even if you remove the time afterwards. The document search finds “Prüfbericht” also as “Pruefbericht”. In imports and on the article you write countries by their name. And the order board says when it could not check dates because you lack a right."
+    }
+  },
+  {
     "version": "2026.12.30.14",
     "date": "2026-12-30",
     "de": {
