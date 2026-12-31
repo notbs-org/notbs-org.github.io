@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.4",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Teiletausch ohne erfasstes altes Teil",
+      "text": "Du tauschst ein Teil an einer Maschine, deren Teile nie jemand erfasst hat? Dann trägst du nur noch das neue Teil ein. Sind Teile erfasst, wählst du beim alten „War nie erfasst“. Das neue Teil findest du über seinen Namen oder seine Nummer, und es zählt in seiner eigenen Einheit, ein Riemen zum Beispiel in Metern."
+    },
+    "en": {
+      "title": "Replace a part that was never recorded",
+      "text": "Are you replacing a part of a machine whose parts nobody ever recorded? Then you only enter the new part. If parts are recorded, choose “It was never recorded” for the old one. You find the new part by its name or number, and it counts in its own unit, a belt for example in metres."
+    }
+  },
+  {
     "version": "2026.12.31.3",
     "date": "2026-12-31",
     "de": {
