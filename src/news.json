@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.7",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Stillstand auf die Minute, mit Grund",
+      "text": "Eine angebundene Maschine kann jetzt melden, dass sie steht, von wann bis wann und warum. In der Auslastung fehlt dann nur diese Zeit und kein ganzer Tag mehr. Neben der Maschinengruppe siehst du, welche Maschine steht, seit wann und aus welchem Grund. Freie Bestellentwürfe nehmen über die Schnittstelle Preise wie 48 und Mengen wie 2.50 an."
+    },
+    "en": {
+      "title": "Standstills by the minute, with a reason",
+      "text": "A connected machine can now report that it stands still, from when to when and why. The workload then loses only that time and no longer a whole day. Beside the machine group you see which machine stands, since when and for what reason. Free purchase drafts accept prices such as 48 and quantities such as 2.50 through the API."
+    }
+  },
+  {
     "version": "2026.12.31.6",
     "date": "2026-12-31",
     "de": {
