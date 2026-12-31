@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.3",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Maschinen melden, geänderte Teile mit Stand",
+      "text": "Kommt eine Stückliste geändert zurück, zeigt der Vergleich neben jedem geänderten Teil, ob es schon bestellt, am Lager oder in Arbeit ist. Darüber stehen die Montageaufträge, die noch nach der alten Version gebaut werden. In der Auslastung bekommen Maschinen einen Namen, und ein angebundenes Programm meldet, was jede gerade tut und wie lange sie für einen Arbeitsschritt gerüstet hat und gelaufen ist. Das bleibt getrennt von eurer Arbeitszeit."
+    },
+    "en": {
+      "title": "Machines report, changed parts show their state",
+      "text": "When a bill of materials comes back changed, the comparison shows beside each changed part whether it is already ordered, in the warehouse or being built. Above it stand the assembly orders that still build the old version. In the workload machines get a name, and a connected program reports what each one is doing and how long it set up and ran for a work step. That stays separate from your working time."
+    }
+  },
+  {
     "version": "2026.12.31.2",
     "date": "2026-12-31",
     "de": {
