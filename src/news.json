@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.2",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Eigene Zeiten prüfen",
+      "text": "„Bitte prüfen“ in der Auslastung zeigt dir jetzt auch, was an deinen eigenen Zeiten nicht passt: dieselbe Zeit doppelt oder viel mehr als geplant. Die Zeiten der anderen sieht weiter nur, wer das Recht dazu hat. Dein KI-Programm sieht nach, welche Artikelklassen es schon gibt, bevor es neue vorschlägt. Und Listen in den Antworten des Assistenten sind immer durchgehend nummeriert."
+    },
+    "en": {
+      "title": "Check your own times",
+      "text": "“Please check” in the workload now also shows you what does not fit in your own times: the same time twice, or far more than planned. Only people with the permission still see the times of others. Your AI program looks up which article classes exist before it proposes new ones. And lists in the answers of the assistant are always numbered without gaps."
+    }
+  },
+  {
     "version": "2026.12.31.1",
     "date": "2026-12-31",
     "de": {
