@@ -35,6 +35,7 @@ try {
       "/manufacturing/",
       "/warehouse/",
       "/services/",
+      "/connections/",
       "/news/",
       "/architecture/",
       "/contribute/",

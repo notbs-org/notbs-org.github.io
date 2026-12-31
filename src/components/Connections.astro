@@ -1,0 +1,66 @@
+---
+import { path, translate, type Locale, type Page } from "../site";
+
+const { locale } = Astro.props as { locale: Locale };
+const t = (key: string) => translate(locale, `connections.${key}`);
+const to = (page: Page, rest = "") => path(locale, page) + rest;
+const guide = (de: string, en: string) =>
+  to("docs", `using-nabs/#${locale === "de" ? de : en}`);
+const ways = [
+  {
+    key: "cad",
+    links: [
+      ["video", to("machine-building", "#cad")],
+      [
+        "guide",
+        guide("api-zugang-und-stücklistenimport", "api-access-and-bom-import"),
+      ],
+    ],
+  },
+  {
+    key: "machines",
+    links: [
+      ["video", to("manufacturing", "#virtual-factory")],
+      ["guide", guide("auslastung-der-fertigung", "workload-of-production")],
+    ],
+  },
+  {
+    key: "ai",
+    links: [
+      [
+        "guide",
+        guide(
+          "dein-eigenes-ki-programm-anbinden",
+          "connect-your-own-ai-program",
+        ),
+      ],
+    ],
+  },
+  { key: "api", links: [["reference", to("docs", "api/")]] },
+] as const;
+---
+
+{ways.map(({ key, links }) => (
+  <section class="panel" id={key} aria-labelledby={`${key}-title`}>
+    <h2 id={`${key}-title`}>{t(`${key}.title`)}</h2>
+    <p>{t(`${key}.text`)}</p>
+    <ul>
+      {["1", "2"].map((point) => (
+        <li>{t(`${key}.${point}`)}</li>
+      ))}
+    </ul>
+    <div class="buttons">
+      {links.map(([label, href]) => (
+        <a href={href}>{t(label)} →</a>
+      ))}
+    </div>
+  </section>
+))}
+<section class="panel" aria-labelledby="rules-title">
+  <h2 id="rules-title">{t("rules.title")}</h2>
+  <ul>
+    {["1", "2", "3"].map((rule) => (
+      <li>{t(`rules.${rule}`)}</li>
+    ))}
+  </ul>
+</section>
