@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.6",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Zahlen wie 48.00 und Maschinenmeldungen",
+      "text": "Programme dürfen über die Schnittstelle jetzt auch Preise wie 48.00 und Stunden wie 2.50 schicken. Eine beendete Maschinenmeldung bleibt beendet, auch wenn ihr Beginn verspätet ankommt. Dein eigenes KI-Programm kann acht Artikelklassen mit vielen Merkmalen auf einmal vorschlagen. Und der Assistent sagt, wenn eine Antwort zu lang war und abbricht."
+    },
+    "en": {
+      "title": "Numbers such as 48.00, and machine reports",
+      "text": "Programs may now send prices such as 48.00 and hours such as 2.50 through the API. A machine report that ended stays ended, even if its beginning arrives late. Your own AI program can propose eight article classes with many attributes at once. And the assistant says when an answer was too long and stops."
+    }
+  },
+  {
     "version": "2026.12.31.5",
     "date": "2026-12-31",
     "de": {
