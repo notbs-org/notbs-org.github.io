@@ -1,5 +1,17 @@
 [
   {
+    "version": "2026.12.31.5",
+    "date": "2026-12-31",
+    "de": {
+      "title": "Assistent: gibt nicht gleich auf",
+      "text": "Antwortet das Sprachmodell einmal nicht, fragt der Assistent jetzt noch einmal nach, statt dir sofort die einfache Antwort zu geben. Außerdem nennt er keinen Wochentag mehr, den niemand gesagt hat, und eine Frage wie „Was wäre, wenn ich vier bestelle?“ beantwortet er, ohne gleich eine Bestellung vorzuschlagen."
+    },
+    "en": {
+      "title": "Assistant: does not give up at once",
+      "text": "If the language model does not answer, the assistant now asks it once more instead of giving you the simple answer straight away. It also no longer names a weekday that nobody said, and it answers a question such as “What if I order four?” without proposing an order."
+    }
+  },
+  {
     "version": "2026.12.31.4",
     "date": "2026-12-31",
     "de": {
