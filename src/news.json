@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.1",
+    "date": "2027-01-01",
+    "de": {
+      "title": "Bessere Vorschläge bei vollen Maschinen",
+      "text": "„Was helfen würde“ in der Auslastung prüft jetzt jede Maschinengruppe, an der verspätete Aufträge warten, und nennt die drei besten Auswege. Überschneiden sich zwei Schichten zur Übergabe, zählt die gemeinsame Zeit nur einmal. Speichert ein angebundenes Programm Maschinengruppen ohne Schichten, bleiben eure Schichten erhalten."
+    },
+    "en": {
+      "title": "Better suggestions for full machines",
+      "text": "“What would help” in the workload now looks at every machine group where late orders wait, and names the three best ways out. When two shifts overlap to hand over, the time they share counts only once. When a connected program saves machine groups without shifts, your shifts stay."
+    }
+  },
+  {
     "version": "2026.12.31.10",
     "date": "2026-12-31",
     "de": {
