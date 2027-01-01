@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.6",
+    "date": "2027-01-01",
+    "de": {
+      "title": "Artikel umbenennen, mit Übersicht über die Verwendung",
+      "text": "Der Assistent und dein eigenes KI-Programm können für vorhandene Artikel einen neuen Namen vorschlagen. Der Vorschlag zeigt den alten und den neuen Namen und nennt die Baugruppen, in denen der Artikel steckt. Nummer und Verknüpfungen bleiben, schon geschriebene Belege behalten den alten Namen. Umbenennen dürfen von den mitgelieferten Rollen nur noch Administratoren, auch über die API und beim Import einer Datei."
+    },
+    "en": {
+      "title": "Renaming articles, with a view of where they are used",
+      "text": "The assistant and your own AI program can propose a new name for an existing article. The proposal shows the old and the new name and lists the assemblies that contain the article. Its number and links stay, and papers already written keep the old name. Of the roles that come with NABS, only administrators may rename articles now, also through the API and when importing a file."
+    }
+  },
+  {
     "version": "2027.01.01.5",
     "date": "2027-01-01",
     "de": {
