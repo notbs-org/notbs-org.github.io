@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.3",
+    "date": "2027-01-01",
+    "de": {
+      "title": "Artikelklassen aus Vorlagen",
+      "text": "32 fertige Klassen sind dabei, vom Leitungsschutzschalter über Motoren und Lager bis zur Schraube. Wähle bei den Artikelklassen „Aus Vorlage“, nimm heraus, was du nicht brauchst, und leg sie an. Danach gehören sie deiner Firma. Neue Vorlagen kann jeder beisteuern. Neu sind auch Einheiten wie Ampere, Newtonmeter, Bar und °C."
+    },
+    "en": {
+      "title": "Article classes from templates",
+      "text": "32 ready-made classes are included, from circuit breakers to motors, bearings and screws. Choose “From template” at the article classes, drop what you do not need and create them. Afterwards they belong to your company. Anybody can contribute new templates. Units such as ampere, newton metre, bar and °C are new as well."
+    }
+  },
+  {
     "version": "2027.01.01.2",
     "date": "2027-01-01",
     "de": {
