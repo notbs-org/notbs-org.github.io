@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.5",
+    "date": "2027-01-01",
+    "de": {
+      "title": "An überfällige Rechnungen erinnern",
+      "text": "An einer überfälligen Rechnung bereitet „Zahlungserinnerung senden“ eine freundliche Mail an den Kunden vor. Du liest sie und schickst sie ab; Gebühren oder Mahnstufen gibt es nicht. Eine Lieferantenrechnung, bei der nichts mehr zu zahlen ist, gilt mit der Freigabe als erledigt. Für Artikelklassen gibt es fünf neue Vorlagen, darunter Befehlsgerät, Sicherheitsschalter und Stellantrieb. Und für Feiertage schlägt NABS keine Zusatzschicht mehr vor."
+    },
+    "en": {
+      "title": "Reminding customers of overdue invoices",
+      "text": "On an overdue invoice, “Send payment reminder” prepares a friendly mail to the customer. You read it and send it; there are no fees or dunning levels. A supplier invoice with nothing left to pay is settled when you approve it. There are five new templates for article classes, among them control device, safety switch and valve actuator. And NABS no longer suggests an extra shift on a public holiday."
+    }
+  },
+  {
     "version": "2027.01.01.4",
     "date": "2027-01-01",
     "de": {
