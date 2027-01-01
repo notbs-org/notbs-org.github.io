@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.2",
+    "date": "2027-01-01",
+    "de": {
+      "title": "Feiertage einmal für die ganze Firma",
+      "text": "Wähle in der Auslastung unter „Feiertage“ dein Land und deine Region und trag den Betriebsurlaub dazu ein. An diesen Tagen wird keine Maschine eingeplant. Zehn europäische Länder sind dabei, weitere kann jeder beisteuern. Ein Link öffnet außerdem gleich die Firma, zu der er gehört. Und der Assistent liest den Bestand vieler Artikel in einem Schritt."
+    },
+    "en": {
+      "title": "Public holidays once for the whole company",
+      "text": "In the workload, choose your country and region under “Holidays” and add your company holidays. No machine is planned on these days. Ten European countries are included, and anybody can contribute more. A link now also opens in the company it belongs to. And the assistant reads the stock of many articles in one step."
+    }
+  },
+  {
     "version": "2027.01.01.1",
     "date": "2027-01-01",
     "de": {
