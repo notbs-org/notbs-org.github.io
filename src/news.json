@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.01.4",
+    "date": "2027-01-01",
+    "de": {
+      "title": "Die Bestellnummer des Kunden von Anfang an",
+      "text": "Die Bestellnummer des Kunden trägst du jetzt gleich beim neuen Auftrag ein, und du findest den Auftrag darüber wieder. Bestellt jemand per Mail ohne Angebot, öffnet „Auftrag anlegen“ an der Mail einen ausgefüllten Auftrag mit Kunde, Artikeln, Mengen und Bestellnummer. Du prüfst ihn und legst ihn an. Bestellungen und Lieferantenrechnungen findest du auch mit der Nummer des Lieferanten."
+    },
+    "en": {
+      "title": "The customer’s order number from the start",
+      "text": "You can now enter the customer’s order number with a new order and find the order by it. When somebody orders by mail without a quotation, “Create order” on the mail opens an order that is filled in with the customer, articles, quantities and order number. You check it and create it. You also find purchase orders and supplier invoices by the supplier’s number."
+    }
+  },
+  {
     "version": "2027.01.01.3",
     "date": "2027-01-01",
     "de": {
