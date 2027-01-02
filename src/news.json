@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.02.2",
+    "date": "2027-01-02",
+    "de": {
+      "title": "Schaffen wir das? Das Angebot sagt es dir",
+      "text": "Am Angebot steht jetzt, ob die Fertigung den Wunschtermin schafft. Reicht es nicht, zeigt NABS zwei Auswege: vorziehen, mit den Aufträgen, die dann zu spät würden, oder mehr Stunden, zum Beispiel am Samstag. Lieferzeiten der Teile sind dabei nicht eingerechnet. Umschalter zeigen deutlicher, was gewählt ist, und Bestellungen nennen den Auftrag, für den sie sind. Der Assistent findet Artikel auch, wenn die Nummer anders geschrieben ist, etwa XY.42 statt XY-42."
+    },
+    "en": {
+      "title": "Can we do this? The quotation tells you",
+      "text": "The quotation now says whether production can meet the requested date. If it cannot, NABS shows two ways out: going in front of others, with the orders that would then be too late, or more hours, such as a Saturday. Delivery times of parts are not included. Switches show more clearly what is selected, and purchase orders name the sales order they are for. The assistant finds articles even if the number is written differently, such as XY.42 for XY-42."
+    }
+  },
+  {
     "version": "2027.01.02.1",
     "date": "2027-01-02",
     "de": {
