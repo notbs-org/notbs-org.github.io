@@ -1,4 +1,42 @@
 {
+  "highlights": {
+    "de": {
+      "title": "Das kann Not Another Business System",
+      "seconds": 45,
+      "steps": [
+        "Alles finden mit einer Suche",
+        "Aus der Anfrage wird ein Angebot",
+        "Kalkulieren mit Preis und Marge",
+        "Stücklisten über alle Ebenen",
+        "Auslastung mit der Maus durchspielen",
+        "Sehen, wo jeder Auftrag steht",
+        "Alles zum Auftrag in einer Akte",
+        "Nachbestellen mit zwei Klicks",
+        "Arbeitszeit auf den Tag ziehen",
+        "Liefern und abrechnen",
+        "Zahlungen finden ihre Rechnung",
+        "Jede Maschine hat ihre Produktakte"
+      ]
+    },
+    "en": {
+      "title": "What Not Another Business System can do",
+      "seconds": 45,
+      "steps": [
+        "Find everything with one search",
+        "An inquiry becomes a quotation",
+        "Calculate with price and margin",
+        "Bills of materials on every level",
+        "Try out the workload with the mouse",
+        "See where every order stands",
+        "Everything about an order in one file",
+        "Reorder with two clicks",
+        "Drag working time onto the day",
+        "Ship and invoice",
+        "Payments find their invoice",
+        "Every machine has its product file"
+      ]
+    }
+  },
   "setup": {
     "de": {
       "title": "In wenigen Minuten eingerichtet",
@@ -16,7 +54,7 @@
     },
     "en": {
       "title": "Up and running in minutes",
-      "seconds": 72,
+      "seconds": 73,
       "steps": [
         "Download, set up, start. A Linux machine with Docker is all it takes.",
         "Then a short list walks you through the setup.",
@@ -32,7 +70,7 @@
   "update": {
     "de": {
       "title": "Updates auf Knopfdruck",
-      "seconds": 41,
+      "seconds": 38,
       "steps": [
         "Eine neue Version ist da. Du siehst sie in der Administration.",
         "Vorher steht da, was sich ändert.",
@@ -55,10 +93,62 @@
       ]
     }
   },
+  "search": {
+    "de": {
+      "title": "Eine Suche für alles",
+      "seconds": 28,
+      "steps": [
+        "Ein Feld für Kunden, Aufträge und Artikel.",
+        "Ein Name …",
+        "… eine kurze Auftragsnummer …",
+        "… ein Teil des Artikelnamens …",
+        "… oder ein Tag.",
+        "Enter öffnet den Treffer."
+      ]
+    },
+    "en": {
+      "title": "One search for everything",
+      "seconds": 28,
+      "steps": [
+        "One field for customers, orders and articles.",
+        "A name …",
+        "… a short order number …",
+        "… part of an article name …",
+        "… or a tag.",
+        "Enter opens the hit."
+      ]
+    }
+  },
+  "assistant": {
+    "de": {
+      "title": "Aus einer Anfrage wird ein Angebot",
+      "seconds": 31,
+      "steps": [
+        "Eine Kundenanfrage ist als PDF gekommen.",
+        "Zieh die Datei in den Assistenten und sag, was du brauchst.",
+        "Er findet Kunde, Artikel und Mengen und nimmt deine Preise.",
+        "Prüfen. Noch ist kein Angebot angelegt.",
+        "Erst du übernimmst den Vorschlag.",
+        "Der Angebotsentwurf ist fertig zum Weiterbearbeiten."
+      ]
+    },
+    "en": {
+      "title": "From an inquiry to a quotation",
+      "seconds": 32,
+      "steps": [
+        "A customer sent an inquiry as a PDF.",
+        "Drop the file on the assistant and say what you need.",
+        "It finds customer, articles and quantities and uses your prices.",
+        "Check it. No quotation has been created yet.",
+        "Only you apply the proposal.",
+        "The draft quotation is ready to work on."
+      ]
+    }
+  },
   "calculation": {
     "de": {
       "title": "Kalkulieren und Angebot erstellen",
-      "seconds": 44,
+      "seconds": 45,
       "steps": [
         "Kalkulieren geht, bevor der Kunde feststeht.",
         "Pakete mit Material und Stunden. Rechts entsteht der Preis.",
@@ -73,7 +163,7 @@
     },
     "en": {
       "title": "Calculate a job and quote it",
-      "seconds": 44,
+      "seconds": 45,
       "steps": [
         "You can calculate before the customer is known.",
         "Packages with material and hours. The price builds up on the right.",
@@ -87,31 +177,35 @@
       ]
     }
   },
-  "files": {
+  "planning": {
     "de": {
-      "title": "Auftragsakte und Kundenakte",
-      "seconds": 35,
+      "title": "Auslastung durchspielen",
+      "seconds": 38,
       "steps": [
-        "Die Startseite zeigt, welcher Auftrag hängt.",
-        "In der Auftragsakte steht alles zu diesem Auftrag.",
-        "Warum er hängt und was als Nächstes zu tun ist.",
-        "Die Chronik: wer hat wann was gemacht, mit Belegen.",
-        "Dasselbe gibt es für jeden Kunden. Such ihn einfach.",
-        "Kundenakte: Angebote, Aufträge, Lieferungen, Rechnungen.",
-        "Oben stehen Umsatz und offene Posten."
+        "Passt der nächste Auftrag noch in die Werkstatt?",
+        "Jede Zeile eine Maschinengruppe, jede Spalte eine Woche. Rot ist zu voll.",
+        "Und gleich ein Vorschlag, was helfen würde.",
+        "„Durchspielen“ zeigt die Aufträge als Karten. Gespeichert wird noch nichts.",
+        "Zieh einen Auftrag in eine andere Woche …",
+        "… und sieh sofort, was es heißt: Jetzt wären zwei zu spät.",
+        "Also lieber der Vorschlag: samstags arbeiten.",
+        "Kein Auftrag mehr zu spät.",
+        "Übernehmen entscheidest du."
       ]
     },
     "en": {
-      "title": "Order file and customer file",
-      "seconds": 35,
+      "title": "Try out the workload",
+      "seconds": 37,
       "steps": [
-        "The start page shows which order is stuck.",
-        "The order file holds everything about this order.",
-        "Why it is stuck and what to do next.",
-        "The timeline: who did what and when, with the documents.",
-        "The same exists for every customer. Just search.",
-        "Customer file: quotations, orders, deliveries, invoices.",
-        "Revenue and open items are at the top."
+        "Does the next order still fit into the workshop?",
+        "One row per machine group, one column per week. Red is too full.",
+        "And a suggestion for what would help.",
+        "“Try out” shows the orders as cards. Nothing is saved yet.",
+        "Drag an order into another week …",
+        "… and see at once what it means: now two would be late.",
+        "Then rather the suggestion: work on Saturdays.",
+        "No order is late any more.",
+        "Taking it over is your decision."
       ]
     }
   },
@@ -143,85 +237,174 @@
       ]
     }
   },
-  "assistant": {
+  "files": {
     "de": {
-      "title": "Aus einer Anfrage wird ein Angebot",
-      "seconds": 31,
+      "title": "Auftragsakte und Kundenakte",
+      "seconds": 36,
       "steps": [
-        "Eine Kundenanfrage ist als PDF gekommen.",
-        "Zieh die Datei in den Assistenten und sag, was du brauchst.",
-        "Er findet Kunde, Artikel und Mengen und nimmt deine Preise.",
-        "Prüfen. Noch ist kein Angebot angelegt.",
-        "Erst du übernimmst den Vorschlag.",
-        "Der Angebotsentwurf ist fertig zum Weiterbearbeiten."
+        "Die Startseite zeigt, welcher Auftrag hängt.",
+        "In der Auftragsakte steht alles zu diesem Auftrag.",
+        "Warum er hängt und was als Nächstes zu tun ist.",
+        "Die Chronik: wer hat wann was gemacht, mit Belegen.",
+        "Dasselbe gibt es für jeden Kunden. Such ihn einfach.",
+        "Kundenakte: Angebote, Aufträge, Lieferungen, Rechnungen.",
+        "Oben stehen Umsatz und offene Posten."
       ]
     },
     "en": {
-      "title": "From an inquiry to a quotation",
-      "seconds": 31,
+      "title": "Order file and customer file",
+      "seconds": 36,
       "steps": [
-        "A customer sent an inquiry as a PDF.",
-        "Drop the file on the assistant and say what you need.",
-        "It finds customer, articles and quantities and uses your prices.",
-        "Check it. No quotation has been created yet.",
-        "Only you apply the proposal.",
-        "The draft quotation is ready to work on."
+        "The start page shows which order is stuck.",
+        "The order file holds everything about this order.",
+        "Why it is stuck and what to do next.",
+        "The timeline: who did what and when, with the documents.",
+        "The same exists for every customer. Just search.",
+        "Customer file: quotations, orders, deliveries, invoices.",
+        "Revenue and open items are at the top."
       ]
     }
   },
-  "article": {
+  "reorder": {
     "de": {
-      "title": "Artikel anlegen und taggen",
-      "seconds": 36,
+      "title": "Nachbestellen mit zwei Klicks",
+      "seconds": 24,
       "steps": [
-        "Ein neuer Artikel auf einer Seite.",
-        "Name eintippen, die Artikelnummer wird vorgeschlagen.",
-        "Die Klasse bringt ihre Merkmale mit.",
-        "Verkaufspreis dazu.",
-        "Mit einem Tag findest du ihn später schnell wieder.",
-        "Fertig. Über den Tag kommst du später wieder hin."
+        "Was wird knapp?",
+        "Alles unter Mindestbestand, und was noch unterwegs ist, zählt mit.",
+        "Je Lieferant ein Vorschlag, schon in Kartons gerechnet.",
+        "Entwürfe anlegen …",
+        "… prüfen und auslösen.",
+        "Jede Bestellung bekommt Nummer und PDF. Jetzt fehlt nur die Ware."
       ]
     },
     "en": {
-      "title": "Create and tag an article",
-      "seconds": 36,
+      "title": "Reorder with two clicks",
+      "seconds": 24,
       "steps": [
-        "A new article on one page.",
-        "Type the name; an article number is suggested.",
-        "The class brings its attributes along.",
-        "Add the sales price.",
-        "A tag helps you find it again later.",
-        "Done. The tag leads you back to it later."
+        "What is running low?",
+        "Everything below minimum stock; what is on its way counts too.",
+        "One proposal per supplier, already counted in boxes.",
+        "Create the drafts …",
+        "… check and issue them.",
+        "Each order gets its number and PDF. Now only the goods are missing."
       ]
     }
   },
-  "search": {
+  "invoice": {
     "de": {
-      "title": "Eine Suche für alles",
+      "title": "Vom Auftrag zur Rechnung",
+      "seconds": 31,
+      "steps": [
+        "Alle Teile sind da.",
+        "Ausliefern …",
+        "… der Lieferschein entsteht, der Bestand geht raus.",
+        "Die Anfahrt ist auch erledigt.",
+        "Rechnung erstellen: Positionen, Preise und Steuer stehen schon drin.",
+        "Fertig: als PDF, als E-Rechnung oder direkt per Mail an den Kunden."
+      ]
+    },
+    "en": {
+      "title": "From order to invoice",
+      "seconds": 31,
+      "steps": [
+        "All parts are in.",
+        "Ship the goods …",
+        "… the delivery note is made and the stock goes out.",
+        "The travel is done as well.",
+        "Create the invoice: lines, prices and tax are already there.",
+        "Done: as a PDF, as an e-invoice or by mail straight to the customer."
+      ]
+    }
+  },
+  "bank": {
+    "de": {
+      "title": "Zahlungen aus dem Kontoauszug",
       "seconds": 26,
       "steps": [
-        "Ein Feld für Kunden, Aufträge und Artikel.",
-        "Ein Name …",
-        "… eine kurze Auftragsnummer …",
-        "… ein Teil des Artikelnamens …",
-        "… oder ein Tag.",
-        "Enter öffnet den Treffer."
+        "Zahlungen abtippen? Lade die Datei deiner Bank.",
+        "Jede Zahlung findet ihre Rechnung. Eindeutige sind schon ausgewählt.",
+        "Nennt jemand keine Nummer, kommt ein Vorschlag nach Betrag und Kunde.",
+        "Prüfen …",
+        "… und alle mit einem Klick buchen.",
+        "Gebucht wird nur, was du bestätigst."
       ]
     },
     "en": {
-      "title": "One search for everything",
-      "seconds": 28,
+      "title": "Payments from the bank statement",
+      "seconds": 26,
       "steps": [
-        "One field for customers, orders and articles.",
-        "A name …",
-        "… a short order number …",
-        "… part of an article name …",
-        "… or a tag.",
-        "Enter opens the hit."
+        "Typing in payments? Open the file from your bank.",
+        "Every payment finds its invoice. Clear ones are already selected.",
+        "If someone names no number, you get a proposal by amount and customer.",
+        "Check …",
+        "… and record them all with one click.",
+        "Only what you confirm is recorded."
+      ]
+    }
+  },
+  "time": {
+    "de": {
+      "title": "Arbeitszeit ohne Zettel",
+      "seconds": 29,
+      "steps": [
+        "Woran arbeitest du gerade?",
+        "Ein Klick auf den Auftrag, und die Uhr läuft.",
+        "Fängst du etwas anderes an, endet das Alte von selbst.",
+        "Vergessen? Zieh den Auftrag auf den Tag.",
+        "Dauer eintragen, fertig.",
+        "Die Stunden stehen danach in der Auftragsakte bei den Kosten."
+      ]
+    },
+    "en": {
+      "title": "Working time without paper",
+      "seconds": 29,
+      "steps": [
+        "What are you working on?",
+        "One click on the order and the clock runs.",
+        "Start something else and the old one ends by itself.",
+        "Forgot something? Drag the order onto the day.",
+        "Enter the time, done.",
+        "The hours then show in the order file, next to the costs."
+      ]
+    }
+  },
+  "service": {
+    "de": {
+      "title": "Servicefall und Produktakte",
+      "seconds": 33,
+      "steps": [
+        "Beim Kunden steht eine Maschine. Hier stehen alle offenen Fälle.",
+        "Die Produktakte kennt die Maschine: Lebenslauf, verbaute Teile, Gewährleistung.",
+        "Arbeit erfassen …",
+        "… und sagen, welches Teil raus und welches rein kam.",
+        "Der Fall ist erledigt. Die Akte weiß, was jetzt verbaut ist."
+      ]
+    },
+    "en": {
+      "title": "Service case and product file",
+      "seconds": 32,
+      "steps": [
+        "A customer's machine is down. All open cases are listed here.",
+        "The product file knows the machine: history, installed parts, warranty.",
+        "Record the work …",
+        "… and say which part came out and which went in.",
+        "The case is done. The file knows what is installed now."
       ]
     }
   },
   "bom": {
+    "de": {
+      "title": "Die Stückliste am Artikel",
+      "seconds": 24,
+      "steps": [
+        "Baugruppen tragen ein Symbol. Es führt zur Stückliste.",
+        "Alle Ebenen als Baum, mit Menge und Bestand.",
+        "Drei Stück bauen? Die Mengen rechnen mit.",
+        "Ein Klick öffnet die Baugruppe darunter …",
+        "… und wieder zurück nach oben."
+      ]
+    },
     "en": {
       "title": "The bill of materials on the article",
       "seconds": 25,
@@ -232,16 +415,31 @@
         "One click opens the subassembly …",
         "… and back up again."
       ]
-    },
+    }
+  },
+  "article": {
     "de": {
-      "title": "Die Stückliste am Artikel",
-      "seconds": 24,
+      "title": "Artikel anlegen und taggen",
+      "seconds": 37,
       "steps": [
-        "Baugruppen tragen ein Symbol. Es führt zur Stückliste.",
-        "Alle Ebenen als Baum, mit Menge und Bestand.",
-        "Drei Stück bauen? Die Mengen rechnen mit.",
-        "Ein Klick öffnet die Baugruppe darunter …",
-        "… und wieder zurück nach oben."
+        "Ein neuer Artikel in vier kurzen Schritten.",
+        "Name eintippen, die Artikelnummer wird vorgeschlagen.",
+        "Verkaufspreis dazu.",
+        "Die Klasse bringt ihre Merkmale mit.",
+        "Mit einem Tag findest du ihn später schnell wieder.",
+        "Fertig. Über den Tag kommst du später wieder hin."
+      ]
+    },
+    "en": {
+      "title": "Create and tag an article",
+      "seconds": 37,
+      "steps": [
+        "A new article in four short steps.",
+        "Type the name; an article number is suggested.",
+        "Add the sales price.",
+        "The class brings its attributes along.",
+        "A tag helps you find it again later.",
+        "Done. The tag leads you back to it later."
       ]
     }
   }

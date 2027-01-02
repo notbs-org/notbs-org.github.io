@@ -174,6 +174,31 @@ export class Recorder {
     await target.dispatchEvent("drop", { dataTransfer: transfer });
     await this.settle(600);
   }
+  /** Carry something to another place while the page shows it moving. */
+  async drag(source, target, at = {}) {
+    await source.scrollIntoViewIfNeeded();
+    await this.move(source);
+    const from = this.moves.at(-1);
+    const box = await this.box(target);
+    const x = box.x + (at.x ?? box.width / 2);
+    const y = box.y + (at.y ?? box.height / 2);
+    const steps = 24;
+    const duration = 1300;
+    await this.page.mouse.down();
+    this.moves.push({ t: this.now, end: this.now + duration, x, y });
+    for (let i = 1; i <= steps; i++) {
+      const p = ease(i / steps);
+      await this.page.mouse.move(
+        from.x + (x - from.x) * p,
+        from.y + (y - from.y) * p,
+      );
+      this.now += duration / steps;
+      await this.shot();
+    }
+    await this.settle(400);
+    await this.page.mouse.up();
+    await this.settle(700);
+  }
   /** A new caption waits until the last one could be read. */
   caption(text) {
     const last = this.captions.at(-1);
@@ -365,10 +390,14 @@ export async function render(
     width: WIDTH,
     height: HEIGHT,
   });
-  for (const frame of timeline.frames)
-    frame.url = pathToFileURL(frame.file).href;
-  const preview = timeline.frames.findLast(
-    (frame) => frame.t <= (timeline.poster ?? 0),
+  // Highlights are made of parts of several recordings.
+  const clips = timeline.clips ?? [{ timeline, from: 0 }];
+  for (const clip of clips)
+    for (const frame of clip.timeline.frames)
+      frame.url = pathToFileURL(frame.file).href;
+  const shown = clips[timeline.posterClip ?? 0].timeline;
+  const preview = shown.frames.findLast(
+    (frame) => frame.t <= (shown.poster ?? 0),
   ).url;
   const total = TITLE + timeline.length + END;
   const encoder = spawn(
@@ -386,7 +415,18 @@ export async function render(
   for (let i = 0; i < (total / 1000) * FPS; i++) {
     const at = (i / FPS) * 1000;
     const t = clamp(at - TITLE, 0, timeline.length - 1);
-    const state = stateAt(timeline, t, format);
+    const clip = clips.findLast((part) => (part.at ?? 0) <= t);
+    const within = t - (clip.at ?? 0);
+    const state = stateAt(
+      clip.timeline,
+      clip.from + within * (clip.speed ?? 1),
+      format,
+    );
+    if (clip.text)
+      state.caption = {
+        text: clip.text,
+        opacity: clamp(Math.min(within, clip.length - within) / 180, 0, 1),
+      };
     if (at < TITLE + FADE)
       state.card = {
         kind: "title",

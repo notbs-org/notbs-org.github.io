@@ -219,12 +219,12 @@ try {
       8,
     );
     // The videos wait for the visitor: nothing plays or loads by itself.
-    assert.equal(await page.locator("video").count(), 7);
+    assert.equal(await page.locator("video").count(), 16);
     assert.equal(
       await page
         .locator('video[preload="none"][controls]:not([autoplay])')
         .count(),
-      7,
+      16,
     );
     if (width === 390) {
       await page.goto(base + "/de/vision/?from=test#answer-first");
