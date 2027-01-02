@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.02.1",
+    "date": "2027-01-02",
+    "de": {
+      "title": "Eine Zahlung für mehrere Rechnungen, und Mails zum Nachfragen",
+      "text": "Nennt eine Überweisung mehrere Rechnungen und passt der Betrag genau, buchst du sie im Kontoauszug in einem Schritt. Für überfällige Bestellungen und offene Angebote liegt eine fertige Mail zum Nachfragen bereit. Nachbestellen geht jetzt auch bei nur einem Lieferanten, und die Liste der Servicefälle zeigt auf Wunsch die erledigten. Der Assistent kennt die Ansprechpartner deiner Kunden und Lieferanten und den Umsatz eines Zeitraums. Er bereitet auch Auftragsbestätigungen und Zahlungserinnerungen als Mail vor. Heute zählt jetzt auch kurz nach Mitternacht richtig."
+    },
+    "en": {
+      "title": "One payment for several invoices, and mails to follow up",
+      "text": "When a transfer names several invoices and the amount fits exactly, you record it from the bank statement in one step. Overdue purchase orders and open quotations offer a prepared mail to follow up. You can reorder from one supplier alone, and the service cases list can show the completed ones. The assistant knows the contacts of your customers and suppliers and the revenue of any period. It also prepares order confirmations and payment reminders as mails. Today is now right shortly after midnight as well."
+    }
+  },
+  {
     "version": "2027.01.01.6",
     "date": "2027-01-01",
     "de": {
