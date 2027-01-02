@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.02.4",
+    "date": "2027-01-02",
+    "de": {
+      "title": "Die Bestellung steckt im PDF? NABS liest mit",
+      "text": "Viele Kunden schicken Anfragen und Bestellungen als PDF. NABS liest jetzt auch den Text im Anhang und trägt Bestellnummer, Artikel und Mengen in den Auftrag ein. Vor dem Speichern siehst du, was noch zu klären ist: wenn E-Mail und Anhang verschiedene Mengen nennen, wenn es zu der Bestellnummer schon einen Auftrag gibt oder wenn ein Artikel nicht eindeutig ist. Eingescannte Bilder ohne Text liest NABS nicht. Außerdem meldet die Dublettenprüfung keine Varianten einer Baureihe mehr, etwa Klemmen mit 2,5 und 16 mm². Zahlt ein Kunde mehrere Rechnungen auf einmal und zieht das Skonto ab, teilt NABS die Zahlung auf."
+    },
+    "en": {
+      "title": "The order is in the PDF? NABS reads it",
+      "text": "Many customers send requests and orders as a PDF. NABS now also reads the text of the attachment and fills in the order number, articles and quantities. Before you save, you see what is still to be settled: if the mail and its attachment state different quantities, if an order with that number already exists, or if an article is not clear. Scanned pictures without text are not read. The duplicate check also no longer reports variants of one series, such as terminal blocks of 2.5 and 16 mm². If a customer pays several invoices at once and deducts the cash discount, NABS splits the payment."
+    }
+  },
+  {
     "version": "2027.01.02.3",
     "date": "2027-01-02",
     "de": {
