@@ -1,5 +1,17 @@
 [
   {
+    "version": "2027.01.02.3",
+    "date": "2027-01-02",
+    "de": {
+      "title": "Ein Artikel, mehrere Lieferanten",
+      "text": "Am Artikel stehen jetzt alle Lieferanten, jeder mit eigener Artikelnummer, Einkaufspreis und Lieferzeit. Einer bleibt der bevorzugte; mit einem Klick wird es ein anderer. Bestellst du bei einem der weiteren, stehen seine Nummer und sein Preis in der Bestellung. Jede Lieferantennummer führt in der Suche zum selben Artikel, und beim Zusammenführen doppelter Artikel wandern die Lieferanten mit. Wer nur einen Lieferanten hat, merkt nichts davon."
+    },
+    "en": {
+      "title": "One article, several suppliers",
+      "text": "An article now names all its suppliers, each with its own article number, purchase price and lead time. One stays the preferred one; a click makes it another. If you order from one of the others, its number and price are on the purchase order. Every supplier’s number finds the same article, and merging duplicate articles takes their suppliers along. With a single supplier, nothing changes for you."
+    }
+  },
+  {
     "version": "2027.01.02.2",
     "date": "2027-01-02",
     "de": {
