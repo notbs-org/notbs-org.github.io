@@ -40,7 +40,7 @@ export async function signIn(browser, lang, options) {
   await page.locator("#kc-login, button[type=submit]").first().click();
   await page.waitForURL((url) => !url.pathname.startsWith("/realms/"));
   const company = page.getByRole("button", {
-    name: /Mandant und Organisation|Company and organization/,
+    name: /^(Firma und Bereich|Company and organization)/,
   });
   await company.click();
   await page

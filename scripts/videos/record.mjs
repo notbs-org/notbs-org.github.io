@@ -17,6 +17,10 @@ const { values } = parseArgs({
     lang: { type: "string", default: "de,en" },
     scene: { type: "string", default: Object.keys(scenes).join() },
     format: { type: "string", default: "wide,tall" },
+    // Keeps the recordings for highlights.mjs.
+    keep: { type: "boolean", default: false },
+    // Keeps the recordings for highlights.mjs.
+    keep: { type: "boolean", default: false },
   },
 });
 const out = resolve(values.out);
@@ -84,7 +88,7 @@ for (const lang of values.lang.split(",")) {
           steps: timeline.captions.map(({ text }) => text),
         },
       };
-      const ordered = ["setup", "update", ...Object.keys(scenes)]
+      const ordered = ["highlights", "setup", "update", ...Object.keys(scenes)]
         .filter((key) => list[key])
         .map((key) => [key, list[key]]);
       await writeFile(
@@ -96,7 +100,8 @@ for (const lang of values.lang.split(",")) {
         `${format}/${id}-${lang}.mp4 ${seconds.toFixed(0)} s, ${(size / 1e6).toFixed(2)} MB`,
       );
     }
-    if (formats.length) await rm(frames, { recursive: true, force: true });
+    if (formats.length && !values.keep)
+      await rm(frames, { recursive: true, force: true });
   }
   await context.close();
 }

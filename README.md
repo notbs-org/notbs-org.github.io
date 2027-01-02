@@ -43,7 +43,8 @@ Both come from a running installation with demo data, by script, so they can be 
 export PLAYWRIGHT_PATH=… CHROME_PATH=…   # a Playwright installation and its Chromium; ffmpeg on the PATH, the Inter font installed
 export WORKSPACE_URL=https://nabs.localhost WORKSPACE_USER=… WORKSPACE_PASSWORD_FILE=…   # an administrator
 node scripts/videos/shots.mjs                    # src/assets/screens/, German and English
-node scripts/videos/record.mjs --out /tmp/videos # one scene: --scene bom --lang de --format wide
+node scripts/videos/record.mjs --out /tmp/videos --keep # one scene: --scene bom --lang de --format wide
+node scripts/videos/highlights.mjs --out /tmp/videos    # cuts the highlights from the frames --keep left
 ```
 
 [`scenes.mjs`](scripts/videos/scenes.mjs) holds one task per scene with its captions. `wide` (16:9) is for this site, `tall` (4:5) for social networks. Scenes create records: run `nabsctl reset` and `demo-data` before recording again, and record after the screenshots.
